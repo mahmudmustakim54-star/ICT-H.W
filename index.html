@@ -508,13 +508,13 @@
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 20px;
             padding: 26px;
-            align-items: center;
+            align-items: start;
             margin-bottom: 22px;
         }
 
         .about-photo {
             width: 100%;
-            height: 350px;
+            height: 360px;
             border-radius: 16px;
             overflow: hidden;
             border: 2px solid rgba(0, 242, 254, 0.28);
@@ -535,7 +535,35 @@
         .about-text p {
             color: var(--text-muted);
             margin-bottom: 12px;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
+        }
+
+        .about-text strong {
+            color: #f8fafc;
+        }
+
+        .aesthetic-note-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 242, 254, 0.2);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-top: 8px;
+            margin-bottom: 14px;
+        }
+
+        .aesthetic-note-box small {
+            display: block;
+            color: var(--accent-cyan);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 4px;
+        }
+
+        .aesthetic-note-box p {
+            margin-bottom: 0;
+            font-size: 0.9rem;
+            color: #e2e8f0;
         }
 
         .feature-grid {
@@ -560,6 +588,26 @@
             color: var(--text-muted);
             font-size: 0.9rem;
             margin-bottom: 12px;
+        }
+
+        .family-lines {
+            display: grid;
+            gap: 8px;
+            margin-top: 6px;
+        }
+
+        .family-line {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 10px;
+            padding: 9px 12px;
+            font-size: 0.88rem;
+            color: #e2e8f0;
+        }
+
+        .family-line span {
+            color: var(--accent-cyan);
+            font-weight: 500;
         }
 
         .tag-list {
@@ -607,7 +655,7 @@
         .edu-card p {
             color: var(--text-muted);
             font-size: 0.93rem;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
 
         .edu-meta {
@@ -971,7 +1019,7 @@
                 <div class="avatar-ring">
                     <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
                 </div>
-                <div class="badge">Personal Portfolio • Niamatpur & Rajshahi</div>
+                <div class="badge">Personal Portfolio</div>
                 <h1>Mustakim Mahmud Tusar</h1>
                 <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Yamaha FZ V2 Lover & Web Learner.</p>
                 <div class="btn-group">
@@ -1091,7 +1139,7 @@
         <section id="about" class="page-section">
             <div class="page-header">
                 <h2>About <span>Me</span></h2>
-                <p>My background, living places, and creative interests</p>
+                <p>My soul, dreams, study rhythm, and the people who shape my world</p>
             </div>
 
             <div class="about-grid">
@@ -1099,30 +1147,36 @@
                     <img src="pic2.jpg" alt="Mustakim Mahmud Tusar Portrait">
                 </div>
                 <div class="about-text">
-                    <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
-                    <p>My main home is in <strong>Niamatpur, Naogaon</strong>, and for my college studies I stay in <strong>Sheroil, Boalia, Rajshahi</strong>. After passing SSC in 2026 from <strong>Horipur 2nd High School</strong>, I enrolled in Class 11 (Humanities) at <strong>Rajshahi Cantonment Public School & College</strong>.</p>
-                    <p>I aim to study <strong>Honours in English</strong> in the future. Beyond academics, I enjoy riding our Yamaha FZ V2, crafting aesthetic lyrical edits, taking mobile photos, doing home workouts, and learning HTML & CSS.</p>
+                    <h3>Hello! I'm Mustakim Mahmud Tusar ✨</h3>
+                    <p>I truly love <strong>going on journeys</strong>, and one of my biggest dreams is to take long bike tours toward the <strong>hills and mountains</strong>—places like <strong>Sajek Valley, Bandarban, Nilgiri, and Rangamati</strong> where riders chase clouds, winding roads, and quiet horizons.</p>
+                    <p><strong>English</strong> is my favorite subject, and I hope to build my academic path around it. I also love <strong>going for peaceful walks</strong> to clear my mind, and instead of studying during the day—when it rarely feels right—I focus best when <strong>studying late at night</strong> in the calm silence.</p>
+
+                    <div class="aesthetic-note-box">
+                        <small>Road & Night Mind</small>
+                        <p>Open highways toward the hills, quiet evening walks, and late-night study hours where thoughts flow freely.</p>
+                    </div>
                 </div>
             </div>
 
             <div class="feature-grid">
                 <div class="feature-card">
-                    <h3>🎬 Creative Editing & Visuals</h3>
-                    <p>Producing emotional lyrical overlay edits, calm nature clips, and aesthetic visual stories using clean fonts.</p>
-                    <div class="tag-list">
-                        <span class="tag">CapCut Editing</span>
-                        <span class="tag">Aesthetic Visuals</span>
-                        <span class="tag">Clean Typography</span>
+                    <h3>👨‍👩‍👧 My Family Roots</h3>
+                    <p>My family is my steady anchor through every chapter and dream.</p>
+                    <div class="family-lines">
+                        <div class="family-line"><span>Father:</span> Md. Merajul Islam</div>
+                        <div class="family-line"><span>Mother:</span> Mst. Moslema Begum</div>
+                        <div class="family-line"><span>Elder Sister:</span> Studying at Pabna University</div>
                     </div>
                 </div>
 
                 <div class="feature-card">
-                    <h3>🏋️ Fitness, Tech & Lifestyle</h3>
-                    <p>Staying disciplined with home bodyweight workouts, exploring web development, and relaxing with music and anime.</p>
+                    <h3>🌄 Dreams, Walks & Study Vibe</h3>
+                    <p>What keeps me inspired every week beyond classes and edits.</p>
                     <div class="tag-list">
-                        <span class="tag">Home Workouts</span>
-                        <span class="tag">HTML5 & CSS3</span>
-                        <span class="tag">Bleach & Music</span>
+                        <span class="tag">Hill Bike Tours (Sajek • Bandarban • Nilgiri)</span>
+                        <span class="tag">Favorite Subject: English</span>
+                        <span class="tag">Love Walking</span>
+                        <span class="tag">Night Study Owl</span>
                     </div>
                 </div>
             </div>
@@ -1132,14 +1186,14 @@
         <section id="education" class="page-section">
             <div class="page-header">
                 <h2>Academic <span>Journey</span></h2>
-                <p>My current college and previous school life</p>
+                <p>The institutions that shaped my discipline, growth, and ambitions</p>
             </div>
 
             <!-- Current College Card -->
             <div class="edu-card">
-                <span class="edu-badge">Current Institution • 2026 — Present</span>
+                <span class="edu-badge">Current College • 2026 — Present</span>
                 <h3>Rajshahi Cantonment Public School & College (RCPSC)</h3>
-                <p>I am currently studying in Class 11 under the Humanities (Arts) group in the Bangla Version (Shapla Section). While attending college in Rajshahi, I stay in <strong>Sheroil, Boalia, Rajshahi</strong>, and work toward my future goal of studying English Honours.</p>
+                <p>Stepping into <strong>Rajshahi Cantonment Public School & College</strong> opened a disciplined, inspiring new chapter in Class 11 (Humanities, Bangla Version, Shapla Section). Known for its strong academic environment, structured routine, and dignified standards, RCPSC encourages me to sharpen my expression, read deeper in <strong>English</strong>, and carry myself with focus toward higher goals.</p>
                 
                 <div class="edu-meta">
                     <div class="edu-meta-item">
@@ -1155,19 +1209,19 @@
                         <strong>Sheroil, Boalia, Rajshahi</strong>
                     </div>
                     <div class="edu-meta-item">
-                        <small>Ambition</small>
+                        <small>Future Goal</small>
                         <strong>Honours in English</strong>
                     </div>
                 </div>
 
                 <div class="edu-photos-2">
                     <div class="edu-photo-box">
-                        <img src="college1.jpg" alt="RCPSC View 1">
-                        <div class="edu-photo-label">College Memories 1 (college1.jpg)</div>
+                        <img src="collage1.jpg" alt="RCPSC View 1">
+                        <div class="edu-photo-label">College Memories 1 (collage1.jpg)</div>
                     </div>
                     <div class="edu-photo-box">
-                        <img src="college2.jpg" alt="RCPSC View 2">
-                        <div class="edu-photo-label">College Memories 2 (college2.jpg)</div>
+                        <img src="collage2.jpg" alt="RCPSC View 2">
+                        <div class="edu-photo-label">College Memories 2 (collage2.jpg)</div>
                     </div>
                 </div>
             </div>
@@ -1178,11 +1232,11 @@
                     <div>
                         <span class="edu-badge">Previous School • SSC 2026</span>
                         <h3>Horipur 2nd High School</h3>
-                        <p>I completed my secondary schooling at <strong>Horipur 2nd High School</strong> and passed the 2026 SSC examinations under the Rajshahi Education Board with a <strong>GPA of 4.33 (937 total marks)</strong>. My main home is in <strong>Niamatpur, Naogaon</strong>, where my roots and school memories lie.</p>
+                        <p><strong>Horipur 2nd High School</strong> is where my foundational school years came alive—filled with earnest effort, shared laughter, exam pressure, and unforgettable memories. Completing my SSC in 2026 with a <strong>GPA of 4.33 (937 marks)</strong> here gave me confidence and resilience that still stay with me every single day.</p>
                         <div class="tag-list">
                             <span class="tag">SSC Batch 2026</span>
                             <span class="tag">GPA 4.33 (937 Marks)</span>
-                            <span class="tag">Niamatpur, Naogaon</span>
+                            <span class="tag">Fond School Memories</span>
                         </div>
                     </div>
                     <div class="edu-photo-box">
