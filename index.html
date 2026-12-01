@@ -7,7 +7,7 @@
     <style>
         :root {
             --bg-dark: #060913;
-            --card-bg: rgba(17, 25, 40, 0.85);
+            --card-bg: rgba(17, 25, 40, 0.88);
             --accent-cyan: #00f2fe;
             --accent-blue: #4facfe;
             --accent-purple: #a855f7;
@@ -22,30 +22,36 @@
             font-family: 'Poppins', sans-serif;
         }
 
-        body {
+        html, body {
+            width: 100%;
+            min-height: 100vh;
             background-color: var(--bg-dark);
             background-image: 
-                radial-gradient(at 0% 0%, rgba(79, 172, 254, 0.16) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.16) 0px, transparent 50%);
+                radial-gradient(at 10% 10%, rgba(79, 172, 254, 0.16) 0px, transparent 50%),
+                radial-gradient(at 90% 90%, rgba(168, 85, 247, 0.16) 0px, transparent 50%);
             color: var(--text-main);
             line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        .app-wrapper {
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            overflow-x: hidden;
+            justify-content: space-between;
         }
 
         /* Floating Pill Tab Navbar */
         nav {
             position: fixed;
-            top: 16px;
+            top: 18px;
             left: 50%;
             transform: translateX(-50%);
-            background: rgba(15, 23, 42, 0.9);
+            background: rgba(15, 23, 42, 0.92);
             backdrop-filter: blur(14px);
-            padding: 7px 10px;
+            padding: 7px 12px;
             border-radius: 50px;
-            border: 1px solid rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.14);
             z-index: 1000;
             display: flex;
             gap: 6px;
@@ -58,43 +64,42 @@
             background: transparent;
             border: none;
             color: var(--text-muted);
-            font-size: 0.84rem;
+            font-size: 0.88rem;
             font-weight: 500;
-            padding: 8px 16px;
+            padding: 8px 18px;
             border-radius: 30px;
             cursor: pointer;
             white-space: nowrap;
-            transition: 0.3s;
+            transition: 0.25s;
         }
 
         .nav-btn:hover {
-            color: #fff;
+            color: #ffffff;
         }
 
         .nav-btn.active {
             background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
             color: #060913;
             font-weight: 600;
-            box-shadow: 0 4px 15px rgba(0, 242, 254, 0.35);
+            box-shadow: 0 4px 16px rgba(0, 242, 254, 0.35);
         }
 
-        /* Page Sections (Tabs) */
+        /* Page Sections (Strictly Single Active View) */
         .page-section {
             display: none;
-            max-width: 980px;
+            max-width: 1060px;
             width: 100%;
             margin: 0 auto;
-            padding: 95px 20px 40px;
-            flex: 1;
-            animation: fadeIn 0.35s ease;
+            padding: 96px 24px 42px;
         }
 
         .page-section.active {
             display: block;
+            animation: fadeIn 0.3s ease;
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
+            from { opacity: 0; transform: translateY(8px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
@@ -104,23 +109,23 @@
             flex-direction: column;
             align-items: center;
             text-align: center;
-            padding: 25px 10px 35px;
+            padding: 14px 12px 30px;
         }
 
         .avatar-ring {
-            width: 170px;
-            height: 170px;
+            width: 168px;
+            height: 168px;
             border-radius: 50%;
             padding: 5px;
             background: linear-gradient(45deg, var(--accent-cyan), var(--accent-purple), var(--accent-blue));
-            box-shadow: 0 0 32px rgba(0, 242, 254, 0.38);
-            margin-bottom: 20px;
+            box-shadow: 0 0 32px rgba(0, 242, 254, 0.35);
+            margin-bottom: 18px;
             animation: float 4s ease-in-out infinite;
         }
 
         @keyframes float {
             0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-8px); }
+            50% { transform: translateY(-7px); }
         }
 
         .avatar-ring img {
@@ -136,7 +141,7 @@
             background: rgba(0, 242, 254, 0.1);
             color: var(--accent-cyan);
             border: 1px solid rgba(0, 242, 254, 0.3);
-            padding: 4px 15px;
+            padding: 4px 16px;
             border-radius: 20px;
             font-size: 0.78rem;
             letter-spacing: 1px;
@@ -145,7 +150,7 @@
         }
 
         .hero-box h1 {
-            font-size: clamp(1.9rem, 5vw, 3.1rem);
+            font-size: clamp(2rem, 4vw, 3.1rem);
             font-weight: 700;
             background: linear-gradient(to right, #ffffff, #38bdf8, #c084fc);
             -webkit-background-clip: text;
@@ -154,15 +159,15 @@
         }
 
         .hero-box p {
-            max-width: 600px;
+            max-width: 680px;
             color: var(--text-muted);
-            font-size: 0.98rem;
+            font-size: 1rem;
             margin-bottom: 24px;
         }
 
         .btn-group {
             display: flex;
-            gap: 12px;
+            gap: 14px;
             flex-wrap: wrap;
             justify-content: center;
         }
@@ -171,12 +176,12 @@
             background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
             color: #060913;
             border: none;
-            padding: 11px 24px;
+            padding: 11px 26px;
             border-radius: 30px;
             font-weight: 600;
             font-size: 0.92rem;
             cursor: pointer;
-            transition: 0.3s;
+            transition: 0.25s;
             box-shadow: 0 5px 18px rgba(0, 242, 254, 0.3);
         }
 
@@ -186,13 +191,13 @@
 
         .btn-outline {
             border: 1px solid rgba(255, 255, 255, 0.22);
-            color: #fff;
-            padding: 11px 24px;
+            color: #ffffff;
+            padding: 11px 26px;
             border-radius: 30px;
             font-weight: 500;
             font-size: 0.92rem;
             cursor: pointer;
-            transition: 0.3s;
+            transition: 0.25s;
             background: rgba(255, 255, 255, 0.04);
         }
 
@@ -201,31 +206,30 @@
             color: var(--accent-cyan);
         }
 
-        /* Compact 2x2 Stats Grid */
+        /* 4-Column Desktop Stats Grid */
         .stats-bar {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-            max-width: 680px;
-            margin: 10px auto 0;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-top: 8px;
         }
 
         .stat-item {
             background: var(--card-bg);
-            border: 1px solid rgba(0, 242, 254, 0.16);
+            border: 1px solid rgba(0, 242, 254, 0.18);
             border-radius: 16px;
-            padding: 16px;
+            padding: 18px 14px;
             text-align: center;
         }
 
         .stat-item h3 {
-            font-size: 1.25rem;
+            font-size: 1.3rem;
             color: var(--accent-cyan);
-            margin-bottom: 2px;
+            margin-bottom: 3px;
         }
 
         .stat-item span {
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             color: var(--text-muted);
         }
 
@@ -236,7 +240,7 @@
         }
 
         .page-header h2 {
-            font-size: 1.85rem;
+            font-size: 1.95rem;
         }
 
         .page-header h2 span {
@@ -245,27 +249,27 @@
 
         .page-header p {
             color: var(--text-muted);
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             margin-top: 4px;
         }
 
         /* About Tab Layout */
         .about-grid {
             display: grid;
-            grid-template-columns: 1fr 1.4fr;
-            gap: 24px;
+            grid-template-columns: 320px 1fr;
+            gap: 28px;
             background: var(--card-bg);
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 20px;
-            padding: 24px;
+            padding: 26px;
             align-items: center;
-            margin-bottom: 24px;
+            margin-bottom: 22px;
         }
 
         .about-photo {
             width: 100%;
-            height: 320px;
-            border-radius: 15px;
+            height: 330px;
+            border-radius: 16px;
             overflow: hidden;
             border: 2px solid rgba(0, 242, 254, 0.28);
         }
@@ -278,95 +282,94 @@
         }
 
         .about-text h3 {
-            font-size: 1.4rem;
+            font-size: 1.45rem;
             margin-bottom: 10px;
         }
 
         .about-text p {
             color: var(--text-muted);
             margin-bottom: 12px;
-            font-size: 0.92rem;
+            font-size: 0.95rem;
         }
 
         .feature-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 18px;
-            margin-bottom: 24px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
         }
 
         .feature-card {
             background: var(--card-bg);
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 16px;
-            padding: 20px;
+            padding: 22px;
         }
 
         .feature-card h3 {
-            font-size: 1.1rem;
+            font-size: 1.12rem;
             margin-bottom: 8px;
         }
 
         .feature-card p {
             color: var(--text-muted);
-            font-size: 0.88rem;
+            font-size: 0.9rem;
             margin-bottom: 12px;
         }
 
         .tag-list {
             display: flex;
             flex-wrap: wrap;
-            gap: 7px;
+            gap: 8px;
         }
 
         .tag {
             background: rgba(56, 189, 248, 0.1);
             border: 1px solid rgba(56, 189, 248, 0.25);
             color: #e2e8f0;
-            padding: 4px 11px;
+            padding: 4px 12px;
             border-radius: 20px;
-            font-size: 0.78rem;
+            font-size: 0.8rem;
         }
 
         /* Education Tab Layout */
         .info-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-            margin-bottom: 30px;
+            gap: 16px;
+            margin-bottom: 28px;
         }
 
         .info-box {
             background: var(--card-bg);
             border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 16px;
-            border-radius: 15px;
+            padding: 18px;
+            border-radius: 16px;
         }
 
         .info-box small {
             color: var(--accent-cyan);
             text-transform: uppercase;
-            font-size: 0.7rem;
+            font-size: 0.72rem;
             letter-spacing: 0.8px;
             display: block;
             margin-bottom: 4px;
         }
 
         .info-box h4 {
-            font-size: 0.98rem;
+            font-size: 1.04rem;
             font-weight: 600;
-            margin-bottom: 2px;
+            margin-bottom: 3px;
         }
 
         .info-box p {
             color: var(--text-muted);
-            font-size: 0.82rem;
+            font-size: 0.86rem;
         }
 
         .timeline {
             border-left: 2px solid var(--accent-cyan);
-            padding-left: 20px;
-            max-width: 720px;
+            padding-left: 22px;
+            max-width: 820px;
             margin: 0 auto;
         }
 
@@ -382,7 +385,7 @@
         .timeline-item::before {
             content: '';
             position: absolute;
-            left: -27px;
+            left: -29px;
             top: 20px;
             width: 12px;
             height: 12px;
@@ -393,32 +396,32 @@
 
         .timeline-item span {
             color: var(--accent-cyan);
-            font-size: 0.78rem;
+            font-size: 0.8rem;
             font-weight: 600;
         }
 
         .timeline-item h4 {
-            font-size: 1.02rem;
+            font-size: 1.05rem;
             margin: 3px 0;
         }
 
         .timeline-item p {
             color: var(--text-muted);
-            font-size: 0.86rem;
+            font-size: 0.88rem;
         }
 
-        /* Photos Tab Layout (2-Column Grid even on mobile) */
+        /* Photos Tab Layout (4 Cards in 2x2 or 4-col grid) */
         .gallery-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
         }
 
         .gallery-card {
             position: relative;
             border-radius: 16px;
             overflow: hidden;
-            height: 270px;
+            height: 310px;
             border: 1px solid rgba(255, 255, 255, 0.12);
         }
 
@@ -440,23 +443,23 @@
             left: 0;
             right: 0;
             background: linear-gradient(transparent, rgba(6, 9, 19, 0.95));
-            padding: 20px 12px 10px;
-            font-size: 0.8rem;
-            color: #fff;
+            padding: 22px 14px 12px;
+            font-size: 0.84rem;
+            color: #ffffff;
         }
 
-        /* Social Tab Layout */
+        /* Social Tab Layout (3 Cards in 1 Row on Desktop) */
         .social-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 18px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
         }
 
         .social-card {
             background: var(--card-bg);
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 18px;
-            padding: 24px 20px;
+            padding: 26px 20px;
             text-align: center;
             display: flex;
             flex-direction: column;
@@ -474,765 +477,13 @@
 
         .social-card h3 {
             font-size: 1.2rem;
-            margin-bottom: 6px;
-        }
-
-        .social-card p {
-            color: var(--text-muted);
-            font-size: 0.86rem;
-            margin-bottom: 18px;
-        }
-
-        .social-btn {
-            display: inline-block;
-            padding: 10px 22px;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.88rem;
-            color: #fff;
-        }
-
-        .btn-fb { background: linear-gradient(135deg, #1877f2, #38bdf8); }
-        .btn-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
-        .btn-yt { background: linear-gradient(135deg, #ff0000, #c00000); }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 22px 16px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            color: var(--text-muted);
-            font-size: 0.82rem;
-            margin-top: auto;
-        }
-
-        @media (max-width: 680px) {
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-            .about-photo {
-                height: 260px;
-            }
-            .info-grid {
-                grid-template-columns: 1fr;
-            }
-            .gallery-card {
-                height: 220px;
-            }
-            .nav-btn {
-                padding: 7px 13px;
-                font-size: 0.8rem;
-            }
-        }
-    </style>
-</head>
-<body>
-
-    <!-- Top Multi-Tab Navigation -->
-    <nav>
-        <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
-        <button class="nav-btn" onclick="openPage('about', this)">About</button>
-        <button class="nav-btn" onclick="openPage('education', this)">Education</button>
-        <button class="nav-btn" onclick="openPage('photos', this)">Photos</button>
-        <button class="nav-btn" onclick="openPage('social', this)">Social</button>
-    </nav>
-
-    <!-- 1. HOME PAGE -->
-    <section id="home" class="page-section active">
-        <div class="hero-box">
-            <div class="avatar-ring">
-                <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
-            </div>
-            <div class="badge">Personal Portfolio • Rajshahi</div>
-            <h1>Mustakim Mahmud Tusar</h1>
-            <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Creative Thinker & Web Learner.</p>
-            <div class="btn-group">
-                <button class="btn-primary" onclick="openPageByName('social')">Connect on Social</button>
-                <button class="btn-outline" onclick="openPageByName('about')">Explore My Bio</button>
-            </div>
-        </div>
-
-        <div class="stats-bar">
-            <div class="stat-item">
-                <h3>Class 11</h3>
-                <span>Arts (Humanities)</span>
-            </div>
-            <div class="stat-item">
-                <h3>GPA 4.33</h3>
-                <span>SSC 2026 (937 Marks)</span>
-            </div>
-            <div class="stat-item">
-                <h3>Rajshahi</h3>
-                <span>Hometown, Bangladesh</span>
-            </div>
-            <div class="stat-item">
-                <h3>Creator</h3>
-                <span>Lyrical & Aesthetic Edits</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- 2. ABOUT & LIFESTYLE PAGE -->
-    <section id="about" class="page-section">
-        <div class="page-header">
-            <h2>About <span>Me</span></h2>
-            <p>My background, daily interests, and creative journey</p>
-        </div>
-
-        <div class="about-grid">
-            <div class="about-photo">
-                <img src="pic2.jpg" alt="Mustakim Mahmud Tusar Portrait">
-            </div>
-            <div class="about-text">
-                <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
-                <p>I live in a peaceful rural area in <strong>Rajshahi, Bangladesh</strong>. After completing my SSC in 2026 from the Science background, I chose the <strong>Humanities (Arts)</strong> group for my Higher Secondary studies at <strong>Rajshahi Cantonment Public School & College</strong> (Bangla Version, Shapla Section).</p>
-                <p>My academic dream is to pursue an <strong>Honours degree in English</strong>. Outside the classroom, I am passionate about aesthetic video editing, clean typography, mobile photography, fitness routines, and learning modern web design.</p>
-            </div>
-        </div>
-
-        <div class="feature-grid">
-            <div class="feature-card">
-                <h3>🎬 Creative Editing & Visuals</h3>
-                <p>Producing emotional lyrical overlay edits, calm nature clips, and aesthetic visual stories using clean fonts.</p>
-                <div class="tag-list">
-                    <span class="tag">CapCut Editing</span>
-                    <span class="tag">Aesthetic Visuals</span>
-                    <span class="tag">Clean Typography</span>
-                </div>
-            </div>
-
-            <div class="feature-card">
-                <h3>🏋️ Fitness, Tech & Entertainment</h3>
-                <p>Staying disciplined with home bodyweight workouts, exploring HTML & CSS, and relaxing with soulful music and anime.</p>
-                <div class="tag-list">
-                    <span class="tag">Home Workouts</span>
-                    <span class="tag">HTML5 & CSS3</span>
-                    <span class="tag">Anime & Music</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. EDUCATION & TIMELINE PAGE -->
-    <section id="education" class="page-section">
-        <div class="page-header">
-            <h2>Academic & <span>Journey</span></h2>
-            <p>My educational details and key milestones</p>
-        </div>
-
-        <div class="info-grid">
-            <div class="info-box">
-                <small>Institution</small>
-                <h4>Rajshahi Cantonment Public School & College</h4>
-                <p>Class 11 • Humanities (Shapla Section)</p>
-            </div>
-            <div class="info-box">
-                <small>SSC Result (2026)</small>
-                <h4>GPA 4.33 (937 Marks)</h4>
-                <p>Rajshahi Education Board</p>
-            </div>
-            <div class="info-box">
-                <small>Future Goal</small>
-                <h4>Honours in English</h4>
-                <p>Literature & Communication</p>
-            </div>
-            <div class="info-box">
-                <small>Location</small>
-                <h4>Rajshahi, Bangladesh</h4>
-                <p>Tanore / Nakail Area</p>
-            </div>
-        </div>
-
-        <div class="timeline">
-            <div class="timeline-item">
-                <span>September 2026 — Present</span>
-                <h4>Started College Life at RCPSC</h4>
-                <p>Enrolled in Class 11 (Humanities Group, Shapla Section) at Rajshahi Cantonment Public School & College.</p>
-            </div>
-            <div class="timeline-item">
-                <span>August 2026</span>
-                <h4>Passed SSC Examinations</h4>
-                <p>Successfully completed SSC under Rajshahi Board with GPA 4.33 and 937 total marks.</p>
-            </div>
-            <div class="timeline-item">
-                <span>2025 — 2026</span>
-                <h4>Creative Editing & Digital Journey</h4>
-                <p>Started crafting aesthetic lyrical edits, nature visuals, and exploring mobile editing & HTML web development.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. PHOTOS GALLERY PAGE -->
-    <section id="photos" class="page-section">
-        <div class="page-header">
-            <h2>Featured <span>Moments</span></h2>
-            <p>Captured clicks and everyday memories</p>
-        </div>
-
-        <div class="gallery-grid">
-            <div class="gallery-card">
-                <img src="pic1.jpg" alt="Tusar Outdoor Shot 1">
-                <div class="gallery-caption">Rajshahi Diaries — Outdoor Vibe</div>
-            </div>
-            <div class="gallery-card">
-                <img src="pic2.jpg" alt="Tusar Outdoor Shot 2">
-                <div class="gallery-caption">Calm & Nature — Peaceful Moments</div>
-            </div>
-            <div class="gallery-card">
-                <img src="pic3.jpg" alt="Tusar Moment 3">
-                <div class="gallery-caption">Golden Hours — Everyday Memories</div>
-            </div>
-            <div class="gallery-card">
-                <img src="pic4.jpg" alt="Tusar Moment 4">
-                <div class="gallery-caption">Creative Lens — Aesthetic Frame</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. SOCIAL HUB PAGE -->
-    <section id="social" class="page-section">
-        <div class="page-header">
-            <h2>Connect on <span>Social</span></h2>
-            <p>Follow my content and reach out across platforms</p>
-        </div>
-
-        <div class="social-grid">
-            <div class="social-card fb">
-                <div>
-                    <h3>Facebook</h3>
-                    <p>Follow my daily updates, posts, and connect with me directly on Facebook.</p>
-                </div>
-                <a href="https://www.facebook.com/share/1AMTy4hCxi/" target="_blank" class="social-btn btn-fb">Visit Facebook</a>
-            </div>
-
-            <div class="social-card ig">
-                <div>
-                    <h3>Instagram (@tusar_7740)</h3>
-                    <p>Check out my aesthetic clicks, reels, and personal moments on Instagram.</p>
-                </div>
-                <a href="https://www.instagram.com/tusar_7740?cnvx=MTUzYmQ3MzI4NzNtcw==" target="_blank" class="social-btn btn-ig">Visit Instagram</a>
-            </div>
-
-            <div class="social-card yt">
-                <div>
-                    <h3>YouTube (Unsuccessful)</h3>
-                    <p>Watch my lyrical edits, visual clips, and creative videos on YouTube.</p>
-                </div>
-                <a href="https://youtube.com/@unsuccessful-4" target="_blank" class="social-btn btn-yt">Visit YouTube</a>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>Designed & Built by <strong>Mustakim Mahmud Tusar</strong> &copy; 2026</p>
-    </footer>
-
-    <script>
-        function openPage(pageId, btnElement) {
-            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
-            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
-            document.getElementById(pageId).classList.add('active');
-            btnElement.classList.add('active');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function openPageByName(pageId) {
-            const buttons = document.querySelectorAll('.nav-btn');
-            buttons.forEach(btn => {
-                if (btn.getAttribute('onclick').includes(pageId)) {
-                    openPage(pageId, btn);
-                }
-            });
-        }
-    </script>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mustakim Mahmud Tusar | Official Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-dark: #060913;
-            --card-bg: rgba(17, 25, 40, 0.85);
-            --accent-cyan: #00f2fe;
-            --accent-blue: #4facfe;
-            --accent-purple: #a855f7;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-dark);
-            background-image: 
-                radial-gradient(at 0% 0%, rgba(79, 172, 254, 0.16) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.16) 0px, transparent 50%);
-            color: var(--text-main);
-            line-height: 1.65;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            overflow-x: hidden;
-        }
-
-        /* Floating Pill Tab Navbar */
-        nav {
-            position: fixed;
-            top: 16px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: rgba(15, 23, 42, 0.9);
-            backdrop-filter: blur(14px);
-            padding: 7px 10px;
-            border-radius: 50px;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            z-index: 1000;
-            display: flex;
-            gap: 6px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
-            max-width: 95vw;
-            overflow-x: auto;
-        }
-
-        .nav-btn {
-            background: transparent;
-            border: none;
-            color: var(--text-muted);
-            font-size: 0.84rem;
-            font-weight: 500;
-            padding: 8px 16px;
-            border-radius: 30px;
-            cursor: pointer;
-            white-space: nowrap;
-            transition: 0.3s;
-        }
-
-        .nav-btn:hover {
-            color: #fff;
-        }
-
-        .nav-btn.active {
-            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
-            color: #060913;
-            font-weight: 600;
-            box-shadow: 0 4px 15px rgba(0, 242, 254, 0.35);
-        }
-
-        /* Page Sections (Tabs) */
-        .page-section {
-            display: none;
-            max-width: 980px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 95px 20px 40px;
-            flex: 1;
-            animation: fadeIn 0.35s ease;
-        }
-
-        .page-section.active {
-            display: block;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Hero Section (Home Tab) */
-        .hero-box {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            padding: 25px 10px 35px;
-        }
-
-        .avatar-ring {
-            width: 170px;
-            height: 170px;
-            border-radius: 50%;
-            padding: 5px;
-            background: linear-gradient(45deg, var(--accent-cyan), var(--accent-purple), var(--accent-blue));
-            box-shadow: 0 0 32px rgba(0, 242, 254, 0.38);
-            margin-bottom: 20px;
-            animation: float 4s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-8px); }
-        }
-
-        .avatar-ring img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top;
-            border-radius: 50%;
-            border: 4px solid var(--bg-dark);
-        }
-
-        .badge {
-            background: rgba(0, 242, 254, 0.1);
-            color: var(--accent-cyan);
-            border: 1px solid rgba(0, 242, 254, 0.3);
-            padding: 4px 15px;
-            border-radius: 20px;
-            font-size: 0.78rem;
-            letter-spacing: 1px;
-            margin-bottom: 12px;
-            text-transform: uppercase;
-        }
-
-        .hero-box h1 {
-            font-size: clamp(1.9rem, 5vw, 3.1rem);
-            font-weight: 700;
-            background: linear-gradient(to right, #ffffff, #38bdf8, #c084fc);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 10px;
-        }
-
-        .hero-box p {
-            max-width: 600px;
-            color: var(--text-muted);
-            font-size: 0.98rem;
-            margin-bottom: 24px;
-        }
-
-        .btn-group {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
-            color: #060913;
-            border: none;
-            padding: 11px 24px;
-            border-radius: 30px;
-            font-weight: 600;
-            font-size: 0.92rem;
-            cursor: pointer;
-            transition: 0.3s;
-            box-shadow: 0 5px 18px rgba(0, 242, 254, 0.3);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            color: #fff;
-            padding: 11px 24px;
-            border-radius: 30px;
-            font-weight: 500;
-            font-size: 0.92rem;
-            cursor: pointer;
-            transition: 0.3s;
-            background: rgba(255, 255, 255, 0.04);
-        }
-
-        .btn-outline:hover {
-            border-color: var(--accent-cyan);
-            color: var(--accent-cyan);
-        }
-
-        /* Compact 2x2 Stats Grid */
-        .stats-bar {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-            max-width: 680px;
-            margin: 10px auto 0;
-        }
-
-        .stat-item {
-            background: var(--card-bg);
-            border: 1px solid rgba(0, 242, 254, 0.16);
-            border-radius: 16px;
-            padding: 16px;
-            text-align: center;
-        }
-
-        .stat-item h3 {
-            font-size: 1.25rem;
-            color: var(--accent-cyan);
-            margin-bottom: 2px;
-        }
-
-        .stat-item span {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-        }
-
-        /* Section Titles */
-        .page-header {
-            text-align: center;
-            margin-bottom: 28px;
-        }
-
-        .page-header h2 {
-            font-size: 1.85rem;
-        }
-
-        .page-header h2 span {
-            color: var(--accent-cyan);
-        }
-
-        .page-header p {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            margin-top: 4px;
-        }
-
-        /* About Tab Layout */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.4fr;
-            gap: 24px;
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 20px;
-            padding: 24px;
-            align-items: center;
-            margin-bottom: 24px;
-        }
-
-        .about-photo {
-            width: 100%;
-            height: 320px;
-            border-radius: 15px;
-            overflow: hidden;
-            border: 2px solid rgba(0, 242, 254, 0.28);
-        }
-
-        .about-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top;
-        }
-
-        .about-text h3 {
-            font-size: 1.4rem;
-            margin-bottom: 10px;
-        }
-
-        .about-text p {
-            color: var(--text-muted);
-            margin-bottom: 12px;
-            font-size: 0.92rem;
-        }
-
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 18px;
-            margin-bottom: 24px;
-        }
-
-        .feature-card {
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
-            padding: 20px;
-        }
-
-        .feature-card h3 {
-            font-size: 1.1rem;
             margin-bottom: 8px;
         }
 
-        .feature-card p {
-            color: var(--text-muted);
-            font-size: 0.88rem;
-            margin-bottom: 12px;
-        }
-
-        .tag-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 7px;
-        }
-
-        .tag {
-            background: rgba(56, 189, 248, 0.1);
-            border: 1px solid rgba(56, 189, 248, 0.25);
-            color: #e2e8f0;
-            padding: 4px 11px;
-            border-radius: 20px;
-            font-size: 0.78rem;
-        }
-
-        /* Education Tab Layout */
-        .info-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-            margin-bottom: 30px;
-        }
-
-        .info-box {
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 16px;
-            border-radius: 15px;
-        }
-
-        .info-box small {
-            color: var(--accent-cyan);
-            text-transform: uppercase;
-            font-size: 0.7rem;
-            letter-spacing: 0.8px;
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .info-box h4 {
-            font-size: 0.98rem;
-            font-weight: 600;
-            margin-bottom: 2px;
-        }
-
-        .info-box p {
-            color: var(--text-muted);
-            font-size: 0.82rem;
-        }
-
-        .timeline {
-            border-left: 2px solid var(--accent-cyan);
-            padding-left: 20px;
-            max-width: 720px;
-            margin: 0 auto;
-        }
-
-        .timeline-item {
-            position: relative;
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 14px;
-            padding: 16px 20px;
-            margin-bottom: 16px;
-        }
-
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -27px;
-            top: 20px;
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background: var(--accent-cyan);
-            box-shadow: 0 0 10px var(--accent-cyan);
-        }
-
-        .timeline-item span {
-            color: var(--accent-cyan);
-            font-size: 0.78rem;
-            font-weight: 600;
-        }
-
-        .timeline-item h4 {
-            font-size: 1.02rem;
-            margin: 3px 0;
-        }
-
-        .timeline-item p {
-            color: var(--text-muted);
-            font-size: 0.86rem;
-        }
-
-        /* Photos Tab Layout (2-Column Grid even on mobile) */
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-        }
-
-        .gallery-card {
-            position: relative;
-            border-radius: 16px;
-            overflow: hidden;
-            height: 270px;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-        }
-
-        .gallery-card img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top;
-            transition: 0.4s;
-        }
-
-        .gallery-card:hover img {
-            transform: scale(1.05);
-        }
-
-        .gallery-caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(transparent, rgba(6, 9, 19, 0.95));
-            padding: 20px 12px 10px;
-            font-size: 0.8rem;
-            color: #fff;
-        }
-
-        /* Social Tab Layout */
-        .social-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 18px;
-        }
-
-        .social-card {
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 18px;
-            padding: 24px 20px;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: 0.3s;
-        }
-
-        .social-card:hover {
-            transform: translateY(-4px);
-        }
-
-        .social-card.fb:hover { border-color: #1877f2; }
-        .social-card.ig:hover { border-color: #e1306c; }
-        .social-card.yt:hover { border-color: #ff0000; }
-
-        .social-card h3 {
-            font-size: 1.2rem;
-            margin-bottom: 6px;
-        }
-
         .social-card p {
             color: var(--text-muted);
-            font-size: 0.86rem;
-            margin-bottom: 18px;
+            font-size: 0.88rem;
+            margin-bottom: 20px;
         }
 
         .social-btn {
@@ -1241,8 +492,8 @@
             border-radius: 25px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 0.88rem;
-            color: #fff;
+            font-size: 0.9rem;
+            color: #ffffff;
         }
 
         .btn-fb { background: linear-gradient(135deg, #1877f2, #38bdf8); }
@@ -1252,25 +503,33 @@
         /* Footer */
         footer {
             text-align: center;
-            padding: 22px 16px;
+            padding: 20px 16px;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
             color: var(--text-muted);
-            font-size: 0.82rem;
-            margin-top: auto;
+            font-size: 0.85rem;
         }
 
-        @media (max-width: 680px) {
+        @media (max-width: 900px) {
+            .stats-bar, .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .social-grid, .feature-grid {
+                grid-template-columns: 1fr;
+            }
             .about-grid {
                 grid-template-columns: 1fr;
             }
             .about-photo {
-                height: 260px;
+                height: 280px;
             }
+        }
+
+        @media (max-width: 560px) {
             .info-grid {
                 grid-template-columns: 1fr;
             }
             .gallery-card {
-                height: 220px;
+                height: 230px;
             }
             .nav-btn {
                 padding: 7px 13px;
@@ -1280,224 +539,224 @@
     </style>
 </head>
 <body>
+    <div class="app-wrapper">
+        <!-- Top Multi-Tab Navigation -->
+        <nav>
+            <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
+            <button class="nav-btn" onclick="openPage('about', this)">About</button>
+            <button class="nav-btn" onclick="openPage('education', this)">Education</button>
+            <button class="nav-btn" onclick="openPage('photos', this)">Photos</button>
+            <button class="nav-btn" onclick="openPage('social', this)">Social</button>
+        </nav>
 
-    <!-- Top Multi-Tab Navigation -->
-    <nav>
-        <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
-        <button class="nav-btn" onclick="openPage('about', this)">About</button>
-        <button class="nav-btn" onclick="openPage('education', this)">Education</button>
-        <button class="nav-btn" onclick="openPage('photos', this)">Photos</button>
-        <button class="nav-btn" onclick="openPage('social', this)">Social</button>
-    </nav>
-
-    <!-- 1. HOME PAGE -->
-    <section id="home" class="page-section active">
-        <div class="hero-box">
-            <div class="avatar-ring">
-                <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
-            </div>
-            <div class="badge">Personal Portfolio • Rajshahi</div>
-            <h1>Mustakim Mahmud Tusar</h1>
-            <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Creative Thinker & Web Learner.</p>
-            <div class="btn-group">
-                <button class="btn-primary" onclick="openPageByName('social')">Connect on Social</button>
-                <button class="btn-outline" onclick="openPageByName('about')">Explore My Bio</button>
-            </div>
-        </div>
-
-        <div class="stats-bar">
-            <div class="stat-item">
-                <h3>Class 11</h3>
-                <span>Arts (Humanities)</span>
-            </div>
-            <div class="stat-item">
-                <h3>GPA 4.33</h3>
-                <span>SSC 2026 (937 Marks)</span>
-            </div>
-            <div class="stat-item">
-                <h3>Rajshahi</h3>
-                <span>Hometown, Bangladesh</span>
-            </div>
-            <div class="stat-item">
-                <h3>Creator</h3>
-                <span>Lyrical & Aesthetic Edits</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- 2. ABOUT & LIFESTYLE PAGE -->
-    <section id="about" class="page-section">
-        <div class="page-header">
-            <h2>About <span>Me</span></h2>
-            <p>My background, daily interests, and creative journey</p>
-        </div>
-
-        <div class="about-grid">
-            <div class="about-photo">
-                <img src="pic2.jpg" alt="Mustakim Mahmud Tusar Portrait">
-            </div>
-            <div class="about-text">
-                <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
-                <p>I live in a peaceful rural area in <strong>Rajshahi, Bangladesh</strong>. After completing my SSC in 2026 from the Science background, I chose the <strong>Humanities (Arts)</strong> group for my Higher Secondary studies at <strong>Rajshahi Cantonment Public School & College</strong> (Bangla Version, Shapla Section).</p>
-                <p>My academic dream is to pursue an <strong>Honours degree in English</strong>. Outside the classroom, I am passionate about aesthetic video editing, clean typography, mobile photography, fitness routines, and learning modern web design.</p>
-            </div>
-        </div>
-
-        <div class="feature-grid">
-            <div class="feature-card">
-                <h3>🎬 Creative Editing & Visuals</h3>
-                <p>Producing emotional lyrical overlay edits, calm nature clips, and aesthetic visual stories using clean fonts.</p>
-                <div class="tag-list">
-                    <span class="tag">CapCut Editing</span>
-                    <span class="tag">Aesthetic Visuals</span>
-                    <span class="tag">Clean Typography</span>
+        <!-- 1. HOME PAGE -->
+        <section id="home" class="page-section active">
+            <div class="hero-box">
+                <div class="avatar-ring">
+                    <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
+                </div>
+                <div class="badge">Personal Portfolio • Rajshahi</div>
+                <h1>Mustakim Mahmud Tusar</h1>
+                <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Creative Thinker & Web Learner.</p>
+                <div class="btn-group">
+                    <button class="btn-primary" onclick="openPageByName('social')">Connect on Social</button>
+                    <button class="btn-outline" onclick="openPageByName('about')">Explore My Bio</button>
                 </div>
             </div>
 
-            <div class="feature-card">
-                <h3>🏋️ Fitness, Tech & Entertainment</h3>
-                <p>Staying disciplined with home bodyweight workouts, exploring HTML & CSS, and relaxing with soulful music and anime.</p>
-                <div class="tag-list">
-                    <span class="tag">Home Workouts</span>
-                    <span class="tag">HTML5 & CSS3</span>
-                    <span class="tag">Anime & Music</span>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <h3>Class 11</h3>
+                    <span>Arts (Humanities)</span>
+                </div>
+                <div class="stat-item">
+                    <h3>GPA 4.33</h3>
+                    <span>SSC 2026 (937 Marks)</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Rajshahi</h3>
+                    <span>Hometown, Bangladesh</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Creator</h3>
+                    <span>Lyrical & Aesthetic Edits</span>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 3. EDUCATION & TIMELINE PAGE -->
-    <section id="education" class="page-section">
-        <div class="page-header">
-            <h2>Academic & <span>Journey</span></h2>
-            <p>My educational details and key milestones</p>
-        </div>
+        <!-- 2. ABOUT & LIFESTYLE PAGE -->
+        <section id="about" class="page-section">
+            <div class="page-header">
+                <h2>About <span>Me</span></h2>
+                <p>My background, daily interests, and creative journey</p>
+            </div>
 
-        <div class="info-grid">
-            <div class="info-box">
-                <small>Institution</small>
-                <h4>Rajshahi Cantonment Public School & College</h4>
-                <p>Class 11 • Humanities (Shapla Section)</p>
-            </div>
-            <div class="info-box">
-                <small>SSC Result (2026)</small>
-                <h4>GPA 4.33 (937 Marks)</h4>
-                <p>Rajshahi Education Board</p>
-            </div>
-            <div class="info-box">
-                <small>Future Goal</small>
-                <h4>Honours in English</h4>
-                <p>Literature & Communication</p>
-            </div>
-            <div class="info-box">
-                <small>Location</small>
-                <h4>Rajshahi, Bangladesh</h4>
-                <p>Tanore / Nakail Area</p>
-            </div>
-        </div>
-
-        <div class="timeline">
-            <div class="timeline-item">
-                <span>September 2026 — Present</span>
-                <h4>Started College Life at RCPSC</h4>
-                <p>Enrolled in Class 11 (Humanities Group, Shapla Section) at Rajshahi Cantonment Public School & College.</p>
-            </div>
-            <div class="timeline-item">
-                <span>August 2026</span>
-                <h4>Passed SSC Examinations</h4>
-                <p>Successfully completed SSC under Rajshahi Board with GPA 4.33 and 937 total marks.</p>
-            </div>
-            <div class="timeline-item">
-                <span>2025 — 2026</span>
-                <h4>Creative Editing & Digital Journey</h4>
-                <p>Started crafting aesthetic lyrical edits, nature visuals, and exploring mobile editing & HTML web development.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. PHOTOS GALLERY PAGE -->
-    <section id="photos" class="page-section">
-        <div class="page-header">
-            <h2>Featured <span>Moments</span></h2>
-            <p>Captured clicks and everyday memories</p>
-        </div>
-
-        <div class="gallery-grid">
-            <div class="gallery-card">
-                <img src="pic1.jpg" alt="Tusar Outdoor Shot 1">
-                <div class="gallery-caption">Rajshahi Diaries — Outdoor Vibe</div>
-            </div>
-            <div class="gallery-card">
-                <img src="pic2.jpg" alt="Tusar Outdoor Shot 2">
-                <div class="gallery-caption">Calm & Nature — Peaceful Moments</div>
-            </div>
-            <div class="gallery-card">
-                <img src="pic3.jpg" alt="Tusar Moment 3">
-                <div class="gallery-caption">Golden Hours — Everyday Memories</div>
-            </div>
-            <div class="gallery-card">
-                <img src="pic4.jpg" alt="Tusar Moment 4">
-                <div class="gallery-caption">Creative Lens — Aesthetic Frame</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. SOCIAL HUB PAGE -->
-    <section id="social" class="page-section">
-        <div class="page-header">
-            <h2>Connect on <span>Social</span></h2>
-            <p>Follow my content and reach out across platforms</p>
-        </div>
-
-        <div class="social-grid">
-            <div class="social-card fb">
-                <div>
-                    <h3>Facebook</h3>
-                    <p>Follow my daily updates, posts, and connect with me directly on Facebook.</p>
+            <div class="about-grid">
+                <div class="about-photo">
+                    <img src="pic2.jpg" alt="Mustakim Mahmud Tusar Portrait">
                 </div>
-                <a href="https://www.facebook.com/share/1AMTy4hCxi/" target="_blank" class="social-btn btn-fb">Visit Facebook</a>
-            </div>
-
-            <div class="social-card ig">
-                <div>
-                    <h3>Instagram (@tusar_7740)</h3>
-                    <p>Check out my aesthetic clicks, reels, and personal moments on Instagram.</p>
+                <div class="about-text">
+                    <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
+                    <p>I live in a peaceful rural area in <strong>Rajshahi, Bangladesh</strong>. After completing my SSC in 2026 from the Science background, I chose the <strong>Humanities (Arts)</strong> group for my Higher Secondary studies at <strong>Rajshahi Cantonment Public School & College</strong> (Bangla Version, Shapla Section).</p>
+                    <p>My academic dream is to pursue an <strong>Honours degree in English</strong>. Outside the classroom, I am passionate about aesthetic video editing, clean typography, mobile photography, fitness routines, and learning modern web design.</p>
                 </div>
-                <a href="https://www.instagram.com/tusar_7740?cnvx=MTUzYmQ3MzI4NzNtcw==" target="_blank" class="social-btn btn-ig">Visit Instagram</a>
             </div>
 
-            <div class="social-card yt">
-                <div>
-                    <h3>YouTube (Unsuccessful)</h3>
-                    <p>Watch my lyrical edits, visual clips, and creative videos on YouTube.</p>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🎬 Creative Editing & Visuals</h3>
+                    <p>Producing emotional lyrical overlay edits, calm nature clips, and aesthetic visual stories using clean fonts.</p>
+                    <div class="tag-list">
+                        <span class="tag">CapCut Editing</span>
+                        <span class="tag">Aesthetic Visuals</span>
+                        <span class="tag">Clean Typography</span>
+                    </div>
                 </div>
-                <a href="https://youtube.com/@unsuccessful-4" target="_blank" class="social-btn btn-yt">Visit YouTube</a>
-            </div>
-        </div>
-    </section>
 
-    <footer>
-        <p>Designed & Built by <strong>Mustakim Mahmud Tusar</strong> &copy; 2026</p>
-    </footer>
+                <div class="feature-card">
+                    <h3>🏋️ Fitness, Tech & Entertainment</h3>
+                    <p>Staying disciplined with home bodyweight workouts, exploring HTML & CSS, and relaxing with soulful music and anime.</p>
+                    <div class="tag-list">
+                        <span class="tag">Home Workouts</span>
+                        <span class="tag">HTML5 & CSS3</span>
+                        <span class="tag">Anime & Music</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EDUCATION & TIMELINE PAGE -->
+        <section id="education" class="page-section">
+            <div class="page-header">
+                <h2>Academic & <span>Journey</span></h2>
+                <p>My educational details and key milestones</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <small>Institution</small>
+                    <h4>Rajshahi Cantonment Public School & College</h4>
+                    <p>Class 11 • Humanities (Shapla Section)</p>
+                </div>
+                <div class="info-box">
+                    <small>SSC Result (2026)</small>
+                    <h4>GPA 4.33 (937 Marks)</h4>
+                    <p>Rajshahi Education Board</p>
+                </div>
+                <div class="info-box">
+                    <small>Future Goal</small>
+                    <h4>Honours in English</h4>
+                    <p>Literature & Communication</p>
+                </div>
+                <div class="info-box">
+                    <small>Location</small>
+                    <h4>Rajshahi, Bangladesh</h4>
+                    <p>Tanore / Nakail Area</p>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span>September 2026 — Present</span>
+                    <h4>Started College Life at RCPSC</h4>
+                    <p>Enrolled in Class 11 (Humanities Group, Shapla Section) at Rajshahi Cantonment Public School & College.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>August 2026</span>
+                    <h4>Passed SSC Examinations</h4>
+                    <p>Successfully completed SSC under Rajshahi Board with GPA 4.33 and 937 total marks.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>2025 — 2026</span>
+                    <h4>Creative Editing & Digital Journey</h4>
+                    <p>Started crafting aesthetic lyrical edits, nature visuals, and exploring mobile editing & HTML web development.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PHOTOS GALLERY PAGE -->
+        <section id="photos" class="page-section">
+            <div class="page-header">
+                <h2>Featured <span>Moments</span></h2>
+                <p>Captured clicks and everyday memories</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <img src="pic1.jpg" alt="Tusar Outdoor Shot 1">
+                    <div class="gallery-caption">Rajshahi Diaries — Outdoor Vibe</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic2.jpg" alt="Tusar Outdoor Shot 2">
+                    <div class="gallery-caption">Calm & Nature — Peaceful Moments</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic3.jpg" alt="Tusar Moment 3">
+                    <div class="gallery-caption">Golden Hours — Everyday Memories</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic4.jpg" alt="Tusar Moment 4">
+                    <div class="gallery-caption">Creative Lens — Aesthetic Frame</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SOCIAL HUB PAGE -->
+        <section id="social" class="page-section">
+            <div class="page-header">
+                <h2>Connect on <span>Social</span></h2>
+                <p>Follow my content and reach out across platforms</p>
+            </div>
+
+            <div class="social-grid">
+                <div class="social-card fb">
+                    <div>
+                        <h3>Facebook</h3>
+                        <p>Follow my daily updates, posts, and connect with me directly on Facebook.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1AMTy4hCxi/" target="_blank" class="social-btn btn-fb">Visit Facebook</a>
+                </div>
+
+                <div class="social-card ig">
+                    <div>
+                        <h3>Instagram (@tusar_7740)</h3>
+                        <p>Check out my aesthetic clicks, reels, and personal moments on Instagram.</p>
+                    </div>
+                    <a href="https://www.instagram.com/tusar_7740?cnvx=MTUzYmQ3MzI4NzNtcw==" target="_blank" class="social-btn btn-ig">Visit Instagram</a>
+                </div>
+
+                <div class="social-card yt">
+                    <div>
+                        <h3>YouTube (Unsuccessful)</h3>
+                        <p>Watch my lyrical edits, visual clips, and creative videos on YouTube.</p>
+                    </div>
+                    <a href="https://youtube.com/@unsuccessful-4" target="_blank" class="social-btn btn-yt">Visit YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Designed & Built by <strong>Mustakim Mahmud Tusar</strong> &copy; 2026</p>
+        </footer>
+    </div>
 
     <script>
         function openPage(pageId, btnElement) {
             document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
             document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
             document.getElementById(pageId).classList.add('active');
-            btnElement.classList.add('active');
+            if (btnElement) btnElement.classList.add('active');
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function openPageByName(pageId) {
             const buttons = document.querySelectorAll('.nav-btn');
             buttons.forEach(btn => {
-                if (btn.getAttribute('onclick').includes(pageId)) {
+                if (btn.getAttribute('onclick').includes("'" + pageId + "'")) {
                     openPage(pageId, btn);
                 }
             });
         }
     </script>
-
 </body>
 </html>
