@@ -337,7 +337,7 @@
         .left-info-box h3 {
             font-size: 1.18rem;
             color: #ffffff;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .left-info-box h3 span {
@@ -346,27 +346,44 @@
 
         .left-info-box p {
             color: var(--text-muted);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             margin-bottom: 14px;
         }
 
-        .mini-highlight-list {
+        .skills-symbol-list {
             display: grid;
             gap: 10px;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
 
-        .mini-highlight {
+        .skill-symbol-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 12px;
             padding: 10px 14px;
-            font-size: 0.86rem;
-            color: #e2e8f0;
+            font-size: 0.9rem;
+            color: #f8fafc;
+            transition: 0.25s;
         }
 
-        .mini-highlight strong {
-            color: var(--accent-cyan);
+        .skill-symbol-item:hover {
+            border-color: rgba(0, 242, 254, 0.35);
+            transform: translateX(3px);
+        }
+
+        .skill-symbol-icon {
+            font-size: 1.1rem;
+            width: 28px;
+            height: 28px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: rgba(0, 242, 254, 0.1);
+            border: 1px solid rgba(0, 242, 254, 0.25);
         }
 
         .side-contact-box {
@@ -1015,22 +1032,34 @@
                 <span>— Mustakim Mahmud Tusar</span>
             </div>
 
-            <!-- Balanced 2-Column Bottom Row: Left Info/Skills + Right Direct Contact -->
+            <!-- Balanced 2-Column Bottom Row: Left Skills Only + Right Direct Contact -->
             <div class="home-bottom-row" id="home-contact-box">
                 <div class="left-info-box">
                     <div>
-                        <h3>Quick <span>Overview</span></h3>
-                        <p>A balanced snapshot of what I do, where I stay for college, and how you can reach me directly.</p>
-                        <div class="mini-highlight-list">
-                            <div class="mini-highlight"><strong>Core Skills:</strong> Video Editing, HTML5 & CSS3, Creative Typography, Mobile Photography</div>
-                            <div class="mini-highlight"><strong>Current Stay:</strong> Sheroil, Boalia, Rajshahi (Main Home: Niamatpur, Naogaon)</div>
-                            <div class="mini-highlight"><strong>Top Favorites:</strong> Yamaha FZ V2 & Bleach Anime</div>
+                        <h3>My <span>Skills</span></h3>
+                        <p>Creative and technical skills I practice and improve every day.</p>
+                        <div class="skills-symbol-list">
+                            <div class="skill-symbol-item">
+                                <span class="skill-symbol-icon">🎬</span>
+                                <span>Video Editing & Lyrical Visuals</span>
+                            </div>
+                            <div class="skill-symbol-item">
+                                <span class="skill-symbol-icon">💻</span>
+                                <span>HTML5 & CSS3 Web Design</span>
+                            </div>
+                            <div class="skill-symbol-item">
+                                <span class="skill-symbol-icon">✍️</span>
+                                <span>Creative Typography</span>
+                            </div>
+                            <div class="skill-symbol-item">
+                                <span class="skill-symbol-icon">📸</span>
+                                <span>Mobile Photography</span>
+                            </div>
+                            <div class="skill-symbol-item">
+                                <span class="skill-symbol-icon">🏋️</span>
+                                <span>Bodyweight Fitness Discipline</span>
+                            </div>
                         </div>
-                    </div>
-                    <div class="tag-list">
-                        <span class="tag">RCPSC Class 11</span>
-                        <span class="tag">Humanities</span>
-                        <span class="tag">Web Learner</span>
                     </div>
                 </div>
 
@@ -1133,12 +1162,12 @@
 
                 <div class="edu-photos-2">
                     <div class="edu-photo-box">
-                        <img src="college1.jpg" alt="RCPSC Campus View 1">
-                        <div class="edu-photo-label">RCPSC Campus — College Memories (college1.jpg)</div>
+                        <img src="college1.jpg" alt="RCPSC View 1">
+                        <div class="edu-photo-label">College Memories 1 (college1.jpg)</div>
                     </div>
                     <div class="edu-photo-box">
-                        <img src="college2.jpg" alt="RCPSC Campus View 2">
-                        <div class="edu-photo-label">Rajshahi Cantonment Public School & College (college2.jpg)</div>
+                        <img src="college2.jpg" alt="RCPSC View 2">
+                        <div class="edu-photo-label">College Memories 2 (college2.jpg)</div>
                     </div>
                 </div>
             </div>
@@ -1302,7 +1331,7 @@
                 </div>
                 <div class="gallery-card">
                     <img src="pic5.jpg" alt="Tusar Shot 5">
-                    <div class="gallery-caption">Campus & Life — Personal Click (pic5.jpg)</div>
+                    <div class="gallery-caption">Everyday Frame — Personal Click (pic5.jpg)</div>
                 </div>
                 <div class="gallery-card">
                     <img src="pic6.jpg" alt="Tusar Shot 6">
