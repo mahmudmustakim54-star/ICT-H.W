@@ -44,19 +44,19 @@
         /* Floating Pill Tab Navbar */
         nav {
             position: fixed;
-            top: 18px;
+            top: 16px;
             left: 50%;
             transform: translateX(-50%);
             background: rgba(15, 23, 42, 0.92);
             backdrop-filter: blur(14px);
-            padding: 7px 12px;
+            padding: 7px 10px;
             border-radius: 50px;
             border: 1px solid rgba(255, 255, 255, 0.14);
             z-index: 1000;
             display: flex;
-            gap: 6px;
+            gap: 5px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
-            max-width: 95vw;
+            max-width: 96vw;
             overflow-x: auto;
         }
 
@@ -64,9 +64,9 @@
             background: transparent;
             border: none;
             color: var(--text-muted);
-            font-size: 0.88rem;
+            font-size: 0.84rem;
             font-weight: 500;
-            padding: 8px 18px;
+            padding: 7px 15px;
             border-radius: 30px;
             cursor: pointer;
             white-space: nowrap;
@@ -87,10 +87,10 @@
         /* Page Sections (Strictly Single Active View) */
         .page-section {
             display: none;
-            max-width: 1060px;
+            max-width: 1080px;
             width: 100%;
             margin: 0 auto;
-            padding: 96px 24px 42px;
+            padding: 92px 24px 44px;
         }
 
         .page-section.active {
@@ -109,17 +109,17 @@
             flex-direction: column;
             align-items: center;
             text-align: center;
-            padding: 14px 12px 30px;
+            padding: 10px 12px 22px;
         }
 
         .avatar-ring {
-            width: 168px;
-            height: 168px;
+            width: 158px;
+            height: 158px;
             border-radius: 50%;
             padding: 5px;
             background: linear-gradient(45deg, var(--accent-cyan), var(--accent-purple), var(--accent-blue));
             box-shadow: 0 0 32px rgba(0, 242, 254, 0.35);
-            margin-bottom: 18px;
+            margin-bottom: 16px;
             animation: float 4s ease-in-out infinite;
         }
 
@@ -145,29 +145,29 @@
             border-radius: 20px;
             font-size: 0.78rem;
             letter-spacing: 1px;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             text-transform: uppercase;
         }
 
         .hero-box h1 {
-            font-size: clamp(2rem, 4vw, 3.1rem);
+            font-size: clamp(2rem, 4vw, 3rem);
             font-weight: 700;
             background: linear-gradient(to right, #ffffff, #38bdf8, #c084fc);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .hero-box p {
-            max-width: 680px;
+            max-width: 720px;
             color: var(--text-muted);
-            font-size: 1rem;
-            margin-bottom: 24px;
+            font-size: 0.98rem;
+            margin-bottom: 20px;
         }
 
         .btn-group {
             display: flex;
-            gap: 14px;
+            gap: 12px;
             flex-wrap: wrap;
             justify-content: center;
         }
@@ -176,10 +176,10 @@
             background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
             color: #060913;
             border: none;
-            padding: 11px 26px;
+            padding: 10px 24px;
             border-radius: 30px;
             font-weight: 600;
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             cursor: pointer;
             transition: 0.25s;
             box-shadow: 0 5px 18px rgba(0, 242, 254, 0.3);
@@ -192,10 +192,10 @@
         .btn-outline {
             border: 1px solid rgba(255, 255, 255, 0.22);
             color: #ffffff;
-            padding: 11px 26px;
+            padding: 10px 24px;
             border-radius: 30px;
             font-weight: 500;
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             cursor: pointer;
             transition: 0.25s;
             background: rgba(255, 255, 255, 0.04);
@@ -210,27 +210,100 @@
         .stats-bar {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            margin-top: 8px;
+            gap: 14px;
+            margin-bottom: 20px;
         }
 
         .stat-item {
             background: var(--card-bg);
             border: 1px solid rgba(0, 242, 254, 0.18);
             border-radius: 16px;
-            padding: 18px 14px;
+            padding: 16px 14px;
             text-align: center;
         }
 
         .stat-item h3 {
-            font-size: 1.3rem;
+            font-size: 1.22rem;
             color: var(--accent-cyan);
             margin-bottom: 3px;
         }
 
         .stat-item span {
-            font-size: 0.82rem;
+            font-size: 0.8rem;
             color: var(--text-muted);
+        }
+
+        /* Home Extra Rich Blocks */
+        .home-extra-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 18px;
+            margin-bottom: 18px;
+        }
+
+        .home-panel {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 18px;
+            padding: 20px 22px;
+        }
+
+        .home-panel h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .home-panel p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .loc-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .loc-chip {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 242, 254, 0.18);
+            border-radius: 12px;
+            padding: 11px 14px;
+        }
+
+        .loc-chip small {
+            color: var(--accent-cyan);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .loc-chip strong {
+            font-size: 0.92rem;
+            color: #f8fafc;
+        }
+
+        .quote-banner {
+            background: linear-gradient(135deg, rgba(79, 172, 254, 0.12), rgba(168, 85, 247, 0.12));
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            border-radius: 16px;
+            padding: 16px 22px;
+            text-align: center;
+        }
+
+        .quote-banner p {
+            font-size: 0.95rem;
+            color: #f8fafc;
+            font-style: italic;
+        }
+
+        .quote-banner span {
+            display: block;
+            margin-top: 4px;
+            font-size: 0.8rem;
+            color: var(--accent-cyan);
         }
 
         /* Section Titles */
@@ -256,7 +329,7 @@
         /* About Tab Layout */
         .about-grid {
             display: grid;
-            grid-template-columns: 320px 1fr;
+            grid-template-columns: 310px 1fr;
             gap: 28px;
             background: var(--card-bg);
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -268,7 +341,7 @@
 
         .about-photo {
             width: 100%;
-            height: 330px;
+            height: 320px;
             border-radius: 16px;
             overflow: hidden;
             border: 2px solid rgba(0, 242, 254, 0.28);
@@ -331,86 +404,203 @@
             font-size: 0.8rem;
         }
 
-        /* Education Tab Layout */
-        .info-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 16px;
-            margin-bottom: 28px;
-        }
-
-        .info-box {
+        /* Education Institution Showcase Cards */
+        .edu-card {
             background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 18px;
-            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 20px;
+            padding: 26px;
+            margin-bottom: 24px;
         }
 
-        .info-box small {
+        .edu-badge {
+            display: inline-block;
+            background: rgba(0, 242, 254, 0.12);
             color: var(--accent-cyan);
-            text-transform: uppercase;
-            font-size: 0.72rem;
-            letter-spacing: 0.8px;
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .info-box h4 {
-            font-size: 1.04rem;
+            border: 1px solid rgba(0, 242, 254, 0.28);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.76rem;
             font-weight: 600;
-            margin-bottom: 3px;
+            margin-bottom: 10px;
         }
 
-        .info-box p {
+        .edu-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .edu-card p {
             color: var(--text-muted);
-            font-size: 0.86rem;
-        }
-
-        .timeline {
-            border-left: 2px solid var(--accent-cyan);
-            padding-left: 22px;
-            max-width: 820px;
-            margin: 0 auto;
-        }
-
-        .timeline-item {
-            position: relative;
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 14px;
-            padding: 16px 20px;
+            font-size: 0.93rem;
             margin-bottom: 16px;
         }
 
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -29px;
-            top: 20px;
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background: var(--accent-cyan);
-            box-shadow: 0 0 10px var(--accent-cyan);
+        .edu-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
         }
 
-        .timeline-item span {
+        .edu-meta-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 12px 14px;
+            border-radius: 12px;
+        }
+
+        .edu-meta-item small {
             color: var(--accent-cyan);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .edu-meta-item strong {
+            font-size: 0.92rem;
+            color: #f8fafc;
+        }
+
+        .edu-photos-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .edu-photo-box {
+            position: relative;
+            height: 230px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .edu-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .edu-photo-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.92));
+            padding: 16px 12px 8px;
             font-size: 0.8rem;
-            font-weight: 600;
+            color: #e2e8f0;
         }
 
-        .timeline-item h4 {
-            font-size: 1.05rem;
-            margin: 3px 0;
+        .school-split {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 22px;
+            align-items: center;
         }
 
-        .timeline-item p {
+        /* Favorites / Top Picks Tab */
+        .fav-hero-card {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 26px;
+            background: var(--card-bg);
+            border: 1px solid rgba(0, 242, 254, 0.22);
+            border-radius: 20px;
+            padding: 26px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .fav-photo {
+            width: 100%;
+            height: 280px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 242, 254, 0.3);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .fav-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .fav-details h3 {
+            font-size: 1.45rem;
+            margin-bottom: 8px;
+        }
+
+        .fav-details p {
             color: var(--text-muted);
-            font-size: 0.88rem;
+            font-size: 0.93rem;
+            margin-bottom: 14px;
         }
 
-        /* Photos Tab Layout (4 Cards in 2x2 or 4-col grid) */
+        /* 5-Photo Bike Gallery Grid */
+        .bike-gallery-box {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 20px;
+            padding: 22px;
+            margin-bottom: 24px;
+        }
+
+        .bike-gallery-box h3 {
+            font-size: 1.15rem;
+            margin-bottom: 14px;
+            color: #ffffff;
+        }
+
+        .bike-grid-5 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+
+        .bike-slot {
+            position: relative;
+            height: 195px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 242, 254, 0.24);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .bike-slot img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.35s;
+        }
+
+        .bike-slot:hover img {
+            transform: scale(1.06);
+        }
+
+        .bike-slot-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.94));
+            padding: 14px 8px 6px;
+            font-size: 0.74rem;
+            color: #e2e8f0;
+            text-align: center;
+        }
+
+        .fav-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        /* Photos Tab Layout */
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -448,7 +638,7 @@
             color: #ffffff;
         }
 
-        /* Social Tab Layout (3 Cards in 1 Row on Desktop) */
+        /* Social Tab Layout */
         .social-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -500,6 +690,50 @@
         .btn-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
         .btn-yt { background: linear-gradient(135deg, #ff0000, #c00000); }
 
+        /* Contact / Direct Message Box */
+        .contact-wrap {
+            max-width: 680px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 28px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            background: rgba(6, 9, 19, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            padding: 12px 14px;
+            color: #ffffff;
+            font-size: 0.92rem;
+            outline: none;
+            transition: 0.25s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent-cyan);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
         /* Footer */
         footer {
             text-align: center;
@@ -509,14 +743,20 @@
             font-size: 0.85rem;
         }
 
+        @media (max-width: 960px) {
+            .bike-grid-5 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
         @media (max-width: 900px) {
             .stats-bar, .gallery-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
-            .social-grid, .feature-grid {
+            .social-grid, .feature-grid, .fav-grid-3, .edu-photos-2, .home-extra-grid {
                 grid-template-columns: 1fr;
             }
-            .about-grid {
+            .about-grid, .school-split, .fav-hero-card {
                 grid-template-columns: 1fr;
             }
             .about-photo {
@@ -525,15 +765,15 @@
         }
 
         @media (max-width: 560px) {
-            .info-grid {
-                grid-template-columns: 1fr;
+            .gallery-card, .bike-slot {
+                height: 210px;
             }
-            .gallery-card {
-                height: 230px;
+            .bike-grid-5 {
+                grid-template-columns: repeat(2, 1fr);
             }
             .nav-btn {
-                padding: 7px 13px;
-                font-size: 0.8rem;
+                padding: 6px 12px;
+                font-size: 0.78rem;
             }
         }
     </style>
@@ -545,8 +785,10 @@
             <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
             <button class="nav-btn" onclick="openPage('about', this)">About</button>
             <button class="nav-btn" onclick="openPage('education', this)">Education</button>
+            <button class="nav-btn" onclick="openPage('favorites', this)">Favorites</button>
             <button class="nav-btn" onclick="openPage('photos', this)">Photos</button>
             <button class="nav-btn" onclick="openPage('social', this)">Social</button>
+            <button class="nav-btn" onclick="openPage('contact', this)">Contact</button>
         </nav>
 
         <!-- 1. HOME PAGE -->
@@ -555,32 +797,65 @@
                 <div class="avatar-ring">
                     <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
                 </div>
-                <div class="badge">Personal Portfolio • Rajshahi</div>
+                <div class="badge">Personal Portfolio • Niamatpur & Rajshahi</div>
                 <h1>Mustakim Mahmud Tusar</h1>
-                <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Creative Thinker & Web Learner.</p>
+                <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Yamaha FZ V2 Lover & Web Learner.</p>
                 <div class="btn-group">
-                    <button class="btn-primary" onclick="openPageByName('social')">Connect on Social</button>
-                    <button class="btn-outline" onclick="openPageByName('about')">Explore My Bio</button>
+                    <button class="btn-primary" onclick="openPageByName('education')">Academic Journey</button>
+                    <button class="btn-outline" onclick="openPageByName('favorites')">FZ V2 & Favorites</button>
+                    <button class="btn-outline" onclick="openPageByName('contact')">Direct Message</button>
                 </div>
             </div>
 
             <div class="stats-bar">
                 <div class="stat-item">
                     <h3>Class 11</h3>
-                    <span>Arts (Humanities)</span>
+                    <span>RCPSC • Humanities</span>
                 </div>
                 <div class="stat-item">
                     <h3>GPA 4.33</h3>
-                    <span>SSC 2026 (937 Marks)</span>
+                    <span>SSC 2026 • Horipur 2nd High</span>
                 </div>
                 <div class="stat-item">
-                    <h3>Rajshahi</h3>
-                    <span>Hometown, Bangladesh</span>
+                    <h3>Niamatpur</h3>
+                    <span>Main Home • Naogaon</span>
                 </div>
                 <div class="stat-item">
-                    <h3>Creator</h3>
-                    <span>Lyrical & Aesthetic Edits</span>
+                    <h3>Sheroil</h3>
+                    <span>Study Stay • Rajshahi</span>
                 </div>
+            </div>
+
+            <div class="home-extra-grid">
+                <div class="home-panel">
+                    <h3>Quick Snapshot</h3>
+                    <p>I am currently studying in Class 11 (Humanities, Shapla Section) at <strong>Rajshahi Cantonment Public School & College</strong>, with a dream to pursue <strong>Honours in English</strong>. Alongside studies, I create aesthetic lyrical edits, practice web design with HTML & CSS, and enjoy riding our <strong>Yamaha FZ V2</strong>.</p>
+                    <div class="tag-list">
+                        <span class="tag">English Honours Dream</span>
+                        <span class="tag">Video Editing</span>
+                        <span class="tag">HTML & CSS</span>
+                        <span class="tag">Yamaha FZ V2</span>
+                    </div>
+                </div>
+
+                <div class="home-panel">
+                    <h3>Where I'm Based</h3>
+                    <div class="loc-list">
+                        <div class="loc-chip">
+                            <small>Main Home</small>
+                            <strong>Niamatpur, Naogaon</strong>
+                        </div>
+                        <div class="loc-chip">
+                            <small>Staying for Studies</small>
+                            <strong>Sheroil Kacha Bazar, Rajshahi</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-banner">
+                <p>"Stay consistent, build quietly, and let your work speak when the moment arrives."</p>
+                <span>— Mustakim Mahmud Tusar</span>
             </div>
         </section>
 
@@ -588,7 +863,7 @@
         <section id="about" class="page-section">
             <div class="page-header">
                 <h2>About <span>Me</span></h2>
-                <p>My background, daily interests, and creative journey</p>
+                <p>My background, living places, and creative interests</p>
             </div>
 
             <div class="about-grid">
@@ -597,8 +872,8 @@
                 </div>
                 <div class="about-text">
                     <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
-                    <p>I live in a peaceful rural area in <strong>Rajshahi, Bangladesh</strong>. After completing my SSC in 2026 from the Science background, I chose the <strong>Humanities (Arts)</strong> group for my Higher Secondary studies at <strong>Rajshahi Cantonment Public School & College</strong> (Bangla Version, Shapla Section).</p>
-                    <p>My academic dream is to pursue an <strong>Honours degree in English</strong>. Outside the classroom, I am passionate about aesthetic video editing, clean typography, mobile photography, fitness routines, and learning modern web design.</p>
+                    <p>My main home is in <strong>Niamatpur, Naogaon</strong>, and for my college studies I stay in <strong>Sheroil Kacha Bazar, Rajshahi</strong>. After passing SSC in 2026 from <strong>Horipur 2nd High School</strong>, I enrolled in Class 11 (Humanities) at <strong>Rajshahi Cantonment Public School & College</strong>.</p>
+                    <p>I aim to study <strong>Honours in English</strong> in the future. Beyond academics, I enjoy riding our Yamaha FZ V2, crafting aesthetic lyrical edits, taking mobile photos, doing home workouts, and learning HTML & CSS.</p>
                 </div>
             </div>
 
@@ -614,8 +889,8 @@
                 </div>
 
                 <div class="feature-card">
-                    <h3>🏋️ Fitness, Tech & Entertainment</h3>
-                    <p>Staying disciplined with home bodyweight workouts, exploring HTML & CSS, and relaxing with soulful music and anime.</p>
+                    <h3>🏋️ Fitness, Tech & Lifestyle</h3>
+                    <p>Staying disciplined with home bodyweight workouts, exploring web development, and relaxing with music and anime.</p>
                     <div class="tag-list">
                         <span class="tag">Home Workouts</span>
                         <span class="tag">HTML5 & CSS3</span>
@@ -625,56 +900,157 @@
             </div>
         </section>
 
-        <!-- 3. EDUCATION & TIMELINE PAGE -->
+        <!-- 3. EDUCATION PAGE (College + Previous School with Photo Slots) -->
         <section id="education" class="page-section">
             <div class="page-header">
-                <h2>Academic & <span>Journey</span></h2>
-                <p>My educational details and key milestones</p>
+                <h2>Academic <span>Journey</span></h2>
+                <p>My current college and previous school life</p>
             </div>
 
-            <div class="info-grid">
-                <div class="info-box">
-                    <small>Institution</small>
-                    <h4>Rajshahi Cantonment Public School & College</h4>
-                    <p>Class 11 • Humanities (Shapla Section)</p>
+            <!-- Current College Card -->
+            <div class="edu-card">
+                <span class="edu-badge">Current Institution • 2026 — Present</span>
+                <h3>Rajshahi Cantonment Public School & College (RCPSC)</h3>
+                <p>I am currently studying in Class 11 under the Humanities (Arts) group in the Bangla Version (Shapla Section). While attending college in Rajshahi, I stay around <strong>Sheroil Kacha Bazar, Rajshahi</strong>, and work toward my future goal of studying English Honours.</p>
+                
+                <div class="edu-meta">
+                    <div class="edu-meta-item">
+                        <small>Class & Group</small>
+                        <strong>Class 11 • Humanities (Arts)</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Version & Section</small>
+                        <strong>Bangla Version • Shapla</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Study Stay</small>
+                        <strong>Sheroil Kacha Bazar, Rajshahi</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Ambition</small>
+                        <strong>Honours in English</strong>
+                    </div>
                 </div>
-                <div class="info-box">
-                    <small>SSC Result (2026)</small>
-                    <h4>GPA 4.33 (937 Marks)</h4>
-                    <p>Rajshahi Education Board</p>
-                </div>
-                <div class="info-box">
-                    <small>Future Goal</small>
-                    <h4>Honours in English</h4>
-                    <p>Literature & Communication</p>
-                </div>
-                <div class="info-box">
-                    <small>Location</small>
-                    <h4>Rajshahi, Bangladesh</h4>
-                    <p>Tanore / Nakail Area</p>
+
+                <div class="edu-photos-2">
+                    <div class="edu-photo-box">
+                        <img src="college1.jpg" alt="RCPSC Campus View 1">
+                        <div class="edu-photo-label">RCPSC Campus — College Memories (college1.jpg)</div>
+                    </div>
+                    <div class="edu-photo-box">
+                        <img src="college2.jpg" alt="RCPSC Campus View 2">
+                        <div class="edu-photo-label">Rajshahi Cantonment Public School & College (college2.jpg)</div>
+                    </div>
                 </div>
             </div>
 
-            <div class="timeline">
-                <div class="timeline-item">
-                    <span>September 2026 — Present</span>
-                    <h4>Started College Life at RCPSC</h4>
-                    <p>Enrolled in Class 11 (Humanities Group, Shapla Section) at Rajshahi Cantonment Public School & College.</p>
-                </div>
-                <div class="timeline-item">
-                    <span>August 2026</span>
-                    <h4>Passed SSC Examinations</h4>
-                    <p>Successfully completed SSC under Rajshahi Board with GPA 4.33 and 937 total marks.</p>
-                </div>
-                <div class="timeline-item">
-                    <span>2025 — 2026</span>
-                    <h4>Creative Editing & Digital Journey</h4>
-                    <p>Started crafting aesthetic lyrical edits, nature visuals, and exploring mobile editing & HTML web development.</p>
+            <!-- Previous School Card -->
+            <div class="edu-card">
+                <div class="school-split">
+                    <div>
+                        <span class="edu-badge">Previous School • SSC 2026</span>
+                        <h3>Horipur 2nd High School</h3>
+                        <p>I completed my secondary schooling at <strong>Horipur 2nd High School</strong> and passed the 2026 SSC examinations under the Rajshahi Education Board with a <strong>GPA of 4.33 (937 total marks)</strong>. My main home is in <strong>Niamatpur, Naogaon</strong>, where my roots and school memories lie.</p>
+                        <div class="tag-list">
+                            <span class="tag">SSC Batch 2026</span>
+                            <span class="tag">GPA 4.33 (937 Marks)</span>
+                            <span class="tag">Niamatpur, Naogaon</span>
+                        </div>
+                    </div>
+                    <div class="edu-photo-box">
+                        <img src="school.jpg" alt="Horipur 2nd High School">
+                        <div class="edu-photo-label">Horipur 2nd High School (school.jpg)</div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. PHOTOS GALLERY PAGE -->
+        <!-- 4. FAVORITES / TOP PICKS PAGE -->
+        <section id="favorites" class="page-section">
+            <div class="page-header">
+                <h2>Favorites & <span>Top Picks</span></h2>
+                <p>My Yamaha FZ V2 showcase, top entertainment, and daily favorites</p>
+            </div>
+
+            <!-- Yamaha FZ V2 Showcase -->
+            <div class="fav-hero-card">
+                <div class="fav-photo">
+                    <img src="bike.jpg" alt="Yamaha FZ V2 Main">
+                </div>
+                <div class="fav-details">
+                    <span class="edu-badge">Favorite Machine 🏍️</span>
+                    <h3>Yamaha FZ V2 (FZ-S FI V2)</h3>
+                    <p>My favorite street machine! With its sharp streetfighter look, smooth fuel-injected engine, balanced handling, and comfortable riding feel, it makes every trip between Niamatpur and Rajshahi memorable.</p>
+                    <div class="tag-list">
+                        <span class="tag">149cc FI Engine</span>
+                        <span class="tag">Streetfighter Stance</span>
+                        <span class="tag">Smooth Highway Ride</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Bike Photo Slots -->
+            <div class="bike-gallery-box">
+                <h3>Yamaha FZ V2 — 5 Photo Slots</h3>
+                <div class="bike-grid-5">
+                    <div class="bike-slot">
+                        <img src="bike1.jpg" alt="FZ V2 Shot 1">
+                        <div class="bike-slot-label">FZ V2 Click 1 (bike1.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike2.jpg" alt="FZ V2 Shot 2">
+                        <div class="bike-slot-label">FZ V2 Click 2 (bike2.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike3.jpg" alt="FZ V2 Shot 3">
+                        <div class="bike-slot-label">FZ V2 Click 3 (bike3.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike4.jpg" alt="FZ V2 Shot 4">
+                        <div class="bike-slot-label">FZ V2 Click 4 (bike4.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike5.jpg" alt="FZ V2 Shot 5">
+                        <div class="bike-slot-label">FZ V2 Click 5 (bike5.jpg)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Top Picks -->
+            <div class="fav-grid-3">
+                <div class="feature-card">
+                    <h3>🎌 Favorite Anime</h3>
+                    <p>Action-packed and emotional stories that keep me hooked in my free time.</p>
+                    <div class="tag-list">
+                        <span class="tag">Bleach: TYBW</span>
+                        <span class="tag">Boruto</span>
+                        <span class="tag">Hell's Paradise</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🎵 Music & Edits</h3>
+                    <p>Soulful Hindi and Bengali tracks that inspire my lyrical video edits.</p>
+                    <div class="tag-list">
+                        <span class="tag">Arijit Singh</span>
+                        <span class="tag">Lyrical Overlays</span>
+                        <span class="tag">Lo-Fi & Emotional</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>☕ Everyday Vibes</h3>
+                    <p>Simple things that make my day better after classes and workouts.</p>
+                    <div class="tag-list">
+                        <span class="tag">Milk Tea (Dudh Cha)</span>
+                        <span class="tag">Evening Rides</span>
+                        <span class="tag">Clean Typography</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHOTOS GALLERY PAGE -->
         <section id="photos" class="page-section">
             <div class="page-header">
                 <h2>Featured <span>Moments</span></h2>
@@ -684,7 +1060,7 @@
             <div class="gallery-grid">
                 <div class="gallery-card">
                     <img src="pic1.jpg" alt="Tusar Outdoor Shot 1">
-                    <div class="gallery-caption">Rajshahi Diaries — Outdoor Vibe</div>
+                    <div class="gallery-caption">Everyday Diaries — Outdoor Vibe</div>
                 </div>
                 <div class="gallery-card">
                     <img src="pic2.jpg" alt="Tusar Outdoor Shot 2">
@@ -701,7 +1077,7 @@
             </div>
         </section>
 
-        <!-- 5. SOCIAL HUB PAGE -->
+        <!-- 6. SOCIAL HUB PAGE -->
         <section id="social" class="page-section">
             <div class="page-header">
                 <h2>Connect on <span>Social</span></h2>
@@ -735,6 +1111,32 @@
             </div>
         </section>
 
+        <!-- 7. CONTACT / DIRECT MESSAGE PAGE -->
+        <section id="contact" class="page-section">
+            <div class="page-header">
+                <h2>Direct <span>Message</span></h2>
+                <p>Have a question, feedback, or want to say hello? Send me a message!</p>
+            </div>
+
+            <div class="contact-wrap">
+                <form onsubmit="sendDirectMessage(event)">
+                    <div class="form-group">
+                        <label for="senderName">Your Name</label>
+                        <input type="text" id="senderName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderSubject">Subject</label>
+                        <input type="text" id="senderSubject" placeholder="e.g. Portfolio Feedback / Hello" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderMessage">Message</label>
+                        <textarea id="senderMessage" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </section>
+
         <footer>
             <p>Designed & Built by <strong>Mustakim Mahmud Tusar</strong> &copy; 2026</p>
         </footer>
@@ -756,6 +1158,2363 @@
                     openPage(pageId, btn);
                 }
             });
+        }
+
+        function sendDirectMessage(e) {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value;
+            const subject = document.getElementById('senderSubject').value;
+            const message = document.getElementById('senderMessage').value;
+            const body = encodeURIComponent("From: " + name + "\n\n" + message);
+            window.location.href = "mailto:ahmudmustakim54@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + body;
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustakim Mahmud Tusar | Official Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #060913;
+            --card-bg: rgba(17, 25, 40, 0.88);
+            --accent-cyan: #00f2fe;
+            --accent-blue: #4facfe;
+            --accent-purple: #a855f7;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(at 10% 10%, rgba(79, 172, 254, 0.16) 0px, transparent 50%),
+                radial-gradient(at 90% 90%, rgba(168, 85, 247, 0.16) 0px, transparent 50%);
+            color: var(--text-main);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        .app-wrapper {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Floating Pill Tab Navbar */
+        nav {
+            position: fixed;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(14px);
+            padding: 7px 10px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            z-index: 1000;
+            display: flex;
+            gap: 5px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+            max-width: 96vw;
+            overflow-x: auto;
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 0.84rem;
+            font-weight: 500;
+            padding: 7px 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: 0.25s;
+        }
+
+        .nav-btn:hover {
+            color: #ffffff;
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+            color: #060913;
+            font-weight: 600;
+            box-shadow: 0 4px 16px rgba(0, 242, 254, 0.35);
+        }
+
+        /* Page Sections (Strictly Single Active View) */
+        .page-section {
+            display: none;
+            max-width: 1080px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 92px 24px 44px;
+        }
+
+        .page-section.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hero Section (Home Tab) */
+        .hero-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 10px 12px 22px;
+        }
+
+        .avatar-ring {
+            width: 158px;
+            height: 158px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, var(--accent-cyan), var(--accent-purple), var(--accent-blue));
+            box-shadow: 0 0 32px rgba(0, 242, 254, 0.35);
+            margin-bottom: 16px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+
+        .avatar-ring img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            border-radius: 50%;
+            border: 4px solid var(--bg-dark);
+        }
+
+        .badge {
+            background: rgba(0, 242, 254, 0.1);
+            color: var(--accent-cyan);
+            border: 1px solid rgba(0, 242, 254, 0.3);
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .hero-box h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            background: linear-gradient(to right, #ffffff, #38bdf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .hero-box p {
+            max-width: 720px;
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 20px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+            color: #060913;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.25s;
+            box-shadow: 0 5px 18px rgba(0, 242, 254, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.25s;
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+        }
+
+        /* 4-Column Desktop Stats Grid */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .stat-item {
+            background: var(--card-bg);
+            border: 1px solid rgba(0, 242, 254, 0.18);
+            border-radius: 16px;
+            padding: 16px 14px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 1.22rem;
+            color: var(--accent-cyan);
+            margin-bottom: 3px;
+        }
+
+        .stat-item span {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Home Extra Rich Blocks */
+        .home-extra-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 18px;
+            margin-bottom: 18px;
+        }
+
+        .home-panel {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 18px;
+            padding: 20px 22px;
+        }
+
+        .home-panel h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .home-panel p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .loc-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .loc-chip {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 242, 254, 0.18);
+            border-radius: 12px;
+            padding: 11px 14px;
+        }
+
+        .loc-chip small {
+            color: var(--accent-cyan);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .loc-chip strong {
+            font-size: 0.92rem;
+            color: #f8fafc;
+        }
+
+        .quote-banner {
+            background: linear-gradient(135deg, rgba(79, 172, 254, 0.12), rgba(168, 85, 247, 0.12));
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            border-radius: 16px;
+            padding: 16px 22px;
+            text-align: center;
+        }
+
+        .quote-banner p {
+            font-size: 0.95rem;
+            color: #f8fafc;
+            font-style: italic;
+        }
+
+        .quote-banner span {
+            display: block;
+            margin-top: 4px;
+            font-size: 0.8rem;
+            color: var(--accent-cyan);
+        }
+
+        /* Section Titles */
+        .page-header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .page-header h2 {
+            font-size: 1.95rem;
+        }
+
+        .page-header h2 span {
+            color: var(--accent-cyan);
+        }
+
+        .page-header p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-top: 4px;
+        }
+
+        /* About Tab Layout */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 310px 1fr;
+            gap: 28px;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 26px;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        .about-photo {
+            width: 100%;
+            height: 320px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 242, 254, 0.28);
+        }
+
+        .about-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .about-text h3 {
+            font-size: 1.45rem;
+            margin-bottom: 10px;
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 22px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.12rem;
+            margin-bottom: 8px;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            color: #e2e8f0;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        /* Education Institution Showcase Cards */
+        .edu-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 20px;
+            padding: 26px;
+            margin-bottom: 24px;
+        }
+
+        .edu-badge {
+            display: inline-block;
+            background: rgba(0, 242, 254, 0.12);
+            color: var(--accent-cyan);
+            border: 1px solid rgba(0, 242, 254, 0.28);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .edu-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .edu-card p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+            margin-bottom: 16px;
+        }
+
+        .edu-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .edu-meta-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 12px 14px;
+            border-radius: 12px;
+        }
+
+        .edu-meta-item small {
+            color: var(--accent-cyan);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .edu-meta-item strong {
+            font-size: 0.92rem;
+            color: #f8fafc;
+        }
+
+        .edu-photos-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .edu-photo-box {
+            position: relative;
+            height: 230px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .edu-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .edu-photo-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.92));
+            padding: 16px 12px 8px;
+            font-size: 0.8rem;
+            color: #e2e8f0;
+        }
+
+        .school-split {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 22px;
+            align-items: center;
+        }
+
+        /* Favorites / Top Picks Tab */
+        .fav-hero-card {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 26px;
+            background: var(--card-bg);
+            border: 1px solid rgba(0, 242, 254, 0.22);
+            border-radius: 20px;
+            padding: 26px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .fav-photo {
+            width: 100%;
+            height: 280px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 242, 254, 0.3);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .fav-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .fav-details h3 {
+            font-size: 1.45rem;
+            margin-bottom: 8px;
+        }
+
+        .fav-details p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+            margin-bottom: 14px;
+        }
+
+        /* 5-Photo Bike Gallery Grid */
+        .bike-gallery-box {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 20px;
+            padding: 22px;
+            margin-bottom: 24px;
+        }
+
+        .bike-gallery-box h3 {
+            font-size: 1.15rem;
+            margin-bottom: 14px;
+            color: #ffffff;
+        }
+
+        .bike-grid-5 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+
+        .bike-slot {
+            position: relative;
+            height: 195px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 242, 254, 0.24);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .bike-slot img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.35s;
+        }
+
+        .bike-slot:hover img {
+            transform: scale(1.06);
+        }
+
+        .bike-slot-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.94));
+            padding: 14px 8px 6px;
+            font-size: 0.74rem;
+            color: #e2e8f0;
+            text-align: center;
+        }
+
+        .fav-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        /* Photos Tab Layout */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .gallery-card {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 310px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            transition: 0.4s;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.95));
+            padding: 22px 14px 12px;
+            font-size: 0.84rem;
+            color: #ffffff;
+        }
+
+        /* Social Tab Layout */
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .social-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 26px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: 0.3s;
+        }
+
+        .social-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .social-card.fb:hover { border-color: #1877f2; }
+        .social-card.ig:hover { border-color: #e1306c; }
+        .social-card.yt:hover { border-color: #ff0000; }
+
+        .social-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .social-card p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            margin-bottom: 20px;
+        }
+
+        .social-btn {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #ffffff;
+        }
+
+        .btn-fb { background: linear-gradient(135deg, #1877f2, #38bdf8); }
+        .btn-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+        .btn-yt { background: linear-gradient(135deg, #ff0000, #c00000); }
+
+        /* Contact / Direct Message Box */
+        .contact-wrap {
+            max-width: 680px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 28px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            background: rgba(6, 9, 19, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            padding: 12px 14px;
+            color: #ffffff;
+            font-size: 0.92rem;
+            outline: none;
+            transition: 0.25s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent-cyan);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 960px) {
+            .bike-grid-5 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .stats-bar, .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .social-grid, .feature-grid, .fav-grid-3, .edu-photos-2, .home-extra-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-grid, .school-split, .fav-hero-card {
+                grid-template-columns: 1fr;
+            }
+            .about-photo {
+                height: 280px;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .gallery-card, .bike-slot {
+                height: 210px;
+            }
+            .bike-grid-5 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .nav-btn {
+                padding: 6px 12px;
+                font-size: 0.78rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Top Multi-Tab Navigation -->
+        <nav>
+            <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
+            <button class="nav-btn" onclick="openPage('about', this)">About</button>
+            <button class="nav-btn" onclick="openPage('education', this)">Education</button>
+            <button class="nav-btn" onclick="openPage('favorites', this)">Favorites</button>
+            <button class="nav-btn" onclick="openPage('photos', this)">Photos</button>
+            <button class="nav-btn" onclick="openPage('social', this)">Social</button>
+            <button class="nav-btn" onclick="openPage('contact', this)">Contact</button>
+        </nav>
+
+        <!-- 1. HOME PAGE -->
+        <section id="home" class="page-section active">
+            <div class="hero-box">
+                <div class="avatar-ring">
+                    <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
+                </div>
+                <div class="badge">Personal Portfolio • Niamatpur & Rajshahi</div>
+                <h1>Mustakim Mahmud Tusar</h1>
+                <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Yamaha FZ V2 Lover & Web Learner.</p>
+                <div class="btn-group">
+                    <button class="btn-primary" onclick="openPageByName('education')">Academic Journey</button>
+                    <button class="btn-outline" onclick="openPageByName('favorites')">FZ V2 & Favorites</button>
+                    <button class="btn-outline" onclick="openPageByName('contact')">Direct Message</button>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <h3>Class 11</h3>
+                    <span>RCPSC • Humanities</span>
+                </div>
+                <div class="stat-item">
+                    <h3>GPA 4.33</h3>
+                    <span>SSC 2026 • Horipur 2nd High</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Niamatpur</h3>
+                    <span>Main Home • Naogaon</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Sheroil</h3>
+                    <span>Study Stay • Rajshahi</span>
+                </div>
+            </div>
+
+            <div class="home-extra-grid">
+                <div class="home-panel">
+                    <h3>Quick Snapshot</h3>
+                    <p>I am currently studying in Class 11 (Humanities, Shapla Section) at <strong>Rajshahi Cantonment Public School & College</strong>, with a dream to pursue <strong>Honours in English</strong>. Alongside studies, I create aesthetic lyrical edits, practice web design with HTML & CSS, and enjoy riding our <strong>Yamaha FZ V2</strong>.</p>
+                    <div class="tag-list">
+                        <span class="tag">English Honours Dream</span>
+                        <span class="tag">Video Editing</span>
+                        <span class="tag">HTML & CSS</span>
+                        <span class="tag">Yamaha FZ V2</span>
+                    </div>
+                </div>
+
+                <div class="home-panel">
+                    <h3>Where I'm Based</h3>
+                    <div class="loc-list">
+                        <div class="loc-chip">
+                            <small>Main Home</small>
+                            <strong>Niamatpur, Naogaon</strong>
+                        </div>
+                        <div class="loc-chip">
+                            <small>Staying for Studies</small>
+                            <strong>Sheroil Kacha Bazar, Rajshahi</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-banner">
+                <p>"Stay consistent, build quietly, and let your work speak when the moment arrives."</p>
+                <span>— Mustakim Mahmud Tusar</span>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT & LIFESTYLE PAGE -->
+        <section id="about" class="page-section">
+            <div class="page-header">
+                <h2>About <span>Me</span></h2>
+                <p>My background, living places, and creative interests</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-photo">
+                    <img src="pic2.jpg" alt="Mustakim Mahmud Tusar Portrait">
+                </div>
+                <div class="about-text">
+                    <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
+                    <p>My main home is in <strong>Niamatpur, Naogaon</strong>, and for my college studies I stay in <strong>Sheroil Kacha Bazar, Rajshahi</strong>. After passing SSC in 2026 from <strong>Horipur 2nd High School</strong>, I enrolled in Class 11 (Humanities) at <strong>Rajshahi Cantonment Public School & College</strong>.</p>
+                    <p>I aim to study <strong>Honours in English</strong> in the future. Beyond academics, I enjoy riding our Yamaha FZ V2, crafting aesthetic lyrical edits, taking mobile photos, doing home workouts, and learning HTML & CSS.</p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🎬 Creative Editing & Visuals</h3>
+                    <p>Producing emotional lyrical overlay edits, calm nature clips, and aesthetic visual stories using clean fonts.</p>
+                    <div class="tag-list">
+                        <span class="tag">CapCut Editing</span>
+                        <span class="tag">Aesthetic Visuals</span>
+                        <span class="tag">Clean Typography</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🏋️ Fitness, Tech & Lifestyle</h3>
+                    <p>Staying disciplined with home bodyweight workouts, exploring web development, and relaxing with music and anime.</p>
+                    <div class="tag-list">
+                        <span class="tag">Home Workouts</span>
+                        <span class="tag">HTML5 & CSS3</span>
+                        <span class="tag">Anime & Music</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EDUCATION PAGE (College + Previous School with Photo Slots) -->
+        <section id="education" class="page-section">
+            <div class="page-header">
+                <h2>Academic <span>Journey</span></h2>
+                <p>My current college and previous school life</p>
+            </div>
+
+            <!-- Current College Card -->
+            <div class="edu-card">
+                <span class="edu-badge">Current Institution • 2026 — Present</span>
+                <h3>Rajshahi Cantonment Public School & College (RCPSC)</h3>
+                <p>I am currently studying in Class 11 under the Humanities (Arts) group in the Bangla Version (Shapla Section). While attending college in Rajshahi, I stay around <strong>Sheroil Kacha Bazar, Rajshahi</strong>, and work toward my future goal of studying English Honours.</p>
+                
+                <div class="edu-meta">
+                    <div class="edu-meta-item">
+                        <small>Class & Group</small>
+                        <strong>Class 11 • Humanities (Arts)</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Version & Section</small>
+                        <strong>Bangla Version • Shapla</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Study Stay</small>
+                        <strong>Sheroil Kacha Bazar, Rajshahi</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Ambition</small>
+                        <strong>Honours in English</strong>
+                    </div>
+                </div>
+
+                <div class="edu-photos-2">
+                    <div class="edu-photo-box">
+                        <img src="college1.jpg" alt="RCPSC Campus View 1">
+                        <div class="edu-photo-label">RCPSC Campus — College Memories (college1.jpg)</div>
+                    </div>
+                    <div class="edu-photo-box">
+                        <img src="college2.jpg" alt="RCPSC Campus View 2">
+                        <div class="edu-photo-label">Rajshahi Cantonment Public School & College (college2.jpg)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Previous School Card -->
+            <div class="edu-card">
+                <div class="school-split">
+                    <div>
+                        <span class="edu-badge">Previous School • SSC 2026</span>
+                        <h3>Horipur 2nd High School</h3>
+                        <p>I completed my secondary schooling at <strong>Horipur 2nd High School</strong> and passed the 2026 SSC examinations under the Rajshahi Education Board with a <strong>GPA of 4.33 (937 total marks)</strong>. My main home is in <strong>Niamatpur, Naogaon</strong>, where my roots and school memories lie.</p>
+                        <div class="tag-list">
+                            <span class="tag">SSC Batch 2026</span>
+                            <span class="tag">GPA 4.33 (937 Marks)</span>
+                            <span class="tag">Niamatpur, Naogaon</span>
+                        </div>
+                    </div>
+                    <div class="edu-photo-box">
+                        <img src="school.jpg" alt="Horipur 2nd High School">
+                        <div class="edu-photo-label">Horipur 2nd High School (school.jpg)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FAVORITES / TOP PICKS PAGE -->
+        <section id="favorites" class="page-section">
+            <div class="page-header">
+                <h2>Favorites & <span>Top Picks</span></h2>
+                <p>My Yamaha FZ V2 showcase, top entertainment, and daily favorites</p>
+            </div>
+
+            <!-- Yamaha FZ V2 Showcase -->
+            <div class="fav-hero-card">
+                <div class="fav-photo">
+                    <img src="bike.jpg" alt="Yamaha FZ V2 Main">
+                </div>
+                <div class="fav-details">
+                    <span class="edu-badge">Favorite Machine 🏍️</span>
+                    <h3>Yamaha FZ V2 (FZ-S FI V2)</h3>
+                    <p>My favorite street machine! With its sharp streetfighter look, smooth fuel-injected engine, balanced handling, and comfortable riding feel, it makes every trip between Niamatpur and Rajshahi memorable.</p>
+                    <div class="tag-list">
+                        <span class="tag">149cc FI Engine</span>
+                        <span class="tag">Streetfighter Stance</span>
+                        <span class="tag">Smooth Highway Ride</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Bike Photo Slots -->
+            <div class="bike-gallery-box">
+                <h3>Yamaha FZ V2 — 5 Photo Slots</h3>
+                <div class="bike-grid-5">
+                    <div class="bike-slot">
+                        <img src="bike1.jpg" alt="FZ V2 Shot 1">
+                        <div class="bike-slot-label">FZ V2 Click 1 (bike1.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike2.jpg" alt="FZ V2 Shot 2">
+                        <div class="bike-slot-label">FZ V2 Click 2 (bike2.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike3.jpg" alt="FZ V2 Shot 3">
+                        <div class="bike-slot-label">FZ V2 Click 3 (bike3.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike4.jpg" alt="FZ V2 Shot 4">
+                        <div class="bike-slot-label">FZ V2 Click 4 (bike4.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike5.jpg" alt="FZ V2 Shot 5">
+                        <div class="bike-slot-label">FZ V2 Click 5 (bike5.jpg)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Top Picks -->
+            <div class="fav-grid-3">
+                <div class="feature-card">
+                    <h3>🎌 Favorite Anime</h3>
+                    <p>Action-packed and emotional stories that keep me hooked in my free time.</p>
+                    <div class="tag-list">
+                        <span class="tag">Bleach: TYBW</span>
+                        <span class="tag">Boruto</span>
+                        <span class="tag">Hell's Paradise</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🎵 Music & Edits</h3>
+                    <p>Soulful Hindi and Bengali tracks that inspire my lyrical video edits.</p>
+                    <div class="tag-list">
+                        <span class="tag">Arijit Singh</span>
+                        <span class="tag">Lyrical Overlays</span>
+                        <span class="tag">Lo-Fi & Emotional</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>☕ Everyday Vibes</h3>
+                    <p>Simple things that make my day better after classes and workouts.</p>
+                    <div class="tag-list">
+                        <span class="tag">Milk Tea (Dudh Cha)</span>
+                        <span class="tag">Evening Rides</span>
+                        <span class="tag">Clean Typography</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHOTOS GALLERY PAGE -->
+        <section id="photos" class="page-section">
+            <div class="page-header">
+                <h2>Featured <span>Moments</span></h2>
+                <p>Captured clicks and everyday memories</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <img src="pic1.jpg" alt="Tusar Outdoor Shot 1">
+                    <div class="gallery-caption">Everyday Diaries — Outdoor Vibe</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic2.jpg" alt="Tusar Outdoor Shot 2">
+                    <div class="gallery-caption">Calm & Nature — Peaceful Moments</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic3.jpg" alt="Tusar Moment 3">
+                    <div class="gallery-caption">Golden Hours — Everyday Memories</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic4.jpg" alt="Tusar Moment 4">
+                    <div class="gallery-caption">Creative Lens — Aesthetic Frame</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SOCIAL HUB PAGE -->
+        <section id="social" class="page-section">
+            <div class="page-header">
+                <h2>Connect on <span>Social</span></h2>
+                <p>Follow my content and reach out across platforms</p>
+            </div>
+
+            <div class="social-grid">
+                <div class="social-card fb">
+                    <div>
+                        <h3>Facebook</h3>
+                        <p>Follow my daily updates, posts, and connect with me directly on Facebook.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1AMTy4hCxi/" target="_blank" class="social-btn btn-fb">Visit Facebook</a>
+                </div>
+
+                <div class="social-card ig">
+                    <div>
+                        <h3>Instagram (@tusar_7740)</h3>
+                        <p>Check out my aesthetic clicks, reels, and personal moments on Instagram.</p>
+                    </div>
+                    <a href="https://www.instagram.com/tusar_7740?cnvx=MTUzYmQ3MzI4NzNtcw==" target="_blank" class="social-btn btn-ig">Visit Instagram</a>
+                </div>
+
+                <div class="social-card yt">
+                    <div>
+                        <h3>YouTube (Unsuccessful)</h3>
+                        <p>Watch my lyrical edits, visual clips, and creative videos on YouTube.</p>
+                    </div>
+                    <a href="https://youtube.com/@unsuccessful-4" target="_blank" class="social-btn btn-yt">Visit YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT / DIRECT MESSAGE PAGE -->
+        <section id="contact" class="page-section">
+            <div class="page-header">
+                <h2>Direct <span>Message</span></h2>
+                <p>Have a question, feedback, or want to say hello? Send me a message!</p>
+            </div>
+
+            <div class="contact-wrap">
+                <form onsubmit="sendDirectMessage(event)">
+                    <div class="form-group">
+                        <label for="senderName">Your Name</label>
+                        <input type="text" id="senderName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderSubject">Subject</label>
+                        <input type="text" id="senderSubject" placeholder="e.g. Portfolio Feedback / Hello" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderMessage">Message</label>
+                        <textarea id="senderMessage" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <p>Designed & Built by <strong>Mustakim Mahmud Tusar</strong> &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script>
+        function openPage(pageId, btnElement) {
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            if (btnElement) btnElement.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function openPageByName(pageId) {
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(btn => {
+                if (btn.getAttribute('onclick').includes("'" + pageId + "'")) {
+                    openPage(pageId, btn);
+                }
+            });
+        }
+
+        function sendDirectMessage(e) {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value;
+            const subject = document.getElementById('senderSubject').value;
+            const message = document.getElementById('senderMessage').value;
+            const body = encodeURIComponent("From: " + name + "\n\n" + message);
+            window.location.href = "mailto:ahmudmustakim54@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + body;
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustakim Mahmud Tusar | Official Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #060913;
+            --card-bg: rgba(17, 25, 40, 0.88);
+            --accent-cyan: #00f2fe;
+            --accent-blue: #4facfe;
+            --accent-purple: #a855f7;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(at 10% 10%, rgba(79, 172, 254, 0.16) 0px, transparent 50%),
+                radial-gradient(at 90% 90%, rgba(168, 85, 247, 0.16) 0px, transparent 50%);
+            color: var(--text-main);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        .app-wrapper {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Floating Pill Tab Navbar */
+        nav {
+            position: fixed;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(14px);
+            padding: 7px 10px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            z-index: 1000;
+            display: flex;
+            gap: 5px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+            max-width: 96vw;
+            overflow-x: auto;
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 0.84rem;
+            font-weight: 500;
+            padding: 7px 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: 0.25s;
+        }
+
+        .nav-btn:hover {
+            color: #ffffff;
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+            color: #060913;
+            font-weight: 600;
+            box-shadow: 0 4px 16px rgba(0, 242, 254, 0.35);
+        }
+
+        /* Page Sections (Strictly Single Active View) */
+        .page-section {
+            display: none;
+            max-width: 1080px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 92px 24px 44px;
+        }
+
+        .page-section.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hero Section (Home Tab) */
+        .hero-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 10px 12px 22px;
+        }
+
+        .avatar-ring {
+            width: 158px;
+            height: 158px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, var(--accent-cyan), var(--accent-purple), var(--accent-blue));
+            box-shadow: 0 0 32px rgba(0, 242, 254, 0.35);
+            margin-bottom: 16px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+
+        .avatar-ring img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            border-radius: 50%;
+            border: 4px solid var(--bg-dark);
+        }
+
+        .badge {
+            background: rgba(0, 242, 254, 0.1);
+            color: var(--accent-cyan);
+            border: 1px solid rgba(0, 242, 254, 0.3);
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .hero-box h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            background: linear-gradient(to right, #ffffff, #38bdf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .hero-box p {
+            max-width: 720px;
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 20px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+            color: #060913;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.25s;
+            box-shadow: 0 5px 18px rgba(0, 242, 254, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.25s;
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+        }
+
+        /* 4-Column Desktop Stats Grid */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .stat-item {
+            background: var(--card-bg);
+            border: 1px solid rgba(0, 242, 254, 0.18);
+            border-radius: 16px;
+            padding: 16px 14px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 1.22rem;
+            color: var(--accent-cyan);
+            margin-bottom: 3px;
+        }
+
+        .stat-item span {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Home Extra Rich Blocks */
+        .home-extra-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 18px;
+            margin-bottom: 18px;
+        }
+
+        .home-panel {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 18px;
+            padding: 20px 22px;
+        }
+
+        .home-panel h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .home-panel p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .loc-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .loc-chip {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 242, 254, 0.18);
+            border-radius: 12px;
+            padding: 11px 14px;
+        }
+
+        .loc-chip small {
+            color: var(--accent-cyan);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .loc-chip strong {
+            font-size: 0.92rem;
+            color: #f8fafc;
+        }
+
+        .quote-banner {
+            background: linear-gradient(135deg, rgba(79, 172, 254, 0.12), rgba(168, 85, 247, 0.12));
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            border-radius: 16px;
+            padding: 16px 22px;
+            text-align: center;
+        }
+
+        .quote-banner p {
+            font-size: 0.95rem;
+            color: #f8fafc;
+            font-style: italic;
+        }
+
+        .quote-banner span {
+            display: block;
+            margin-top: 4px;
+            font-size: 0.8rem;
+            color: var(--accent-cyan);
+        }
+
+        /* Section Titles */
+        .page-header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .page-header h2 {
+            font-size: 1.95rem;
+        }
+
+        .page-header h2 span {
+            color: var(--accent-cyan);
+        }
+
+        .page-header p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-top: 4px;
+        }
+
+        /* About Tab Layout */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 310px 1fr;
+            gap: 28px;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 26px;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        .about-photo {
+            width: 100%;
+            height: 320px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 242, 254, 0.28);
+        }
+
+        .about-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .about-text h3 {
+            font-size: 1.45rem;
+            margin-bottom: 10px;
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 22px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.12rem;
+            margin-bottom: 8px;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            color: #e2e8f0;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        /* Education Institution Showcase Cards */
+        .edu-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 20px;
+            padding: 26px;
+            margin-bottom: 24px;
+        }
+
+        .edu-badge {
+            display: inline-block;
+            background: rgba(0, 242, 254, 0.12);
+            color: var(--accent-cyan);
+            border: 1px solid rgba(0, 242, 254, 0.28);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .edu-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .edu-card p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+            margin-bottom: 16px;
+        }
+
+        .edu-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .edu-meta-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 12px 14px;
+            border-radius: 12px;
+        }
+
+        .edu-meta-item small {
+            color: var(--accent-cyan);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .edu-meta-item strong {
+            font-size: 0.92rem;
+            color: #f8fafc;
+        }
+
+        .edu-photos-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .edu-photo-box {
+            position: relative;
+            height: 230px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .edu-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .edu-photo-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.92));
+            padding: 16px 12px 8px;
+            font-size: 0.8rem;
+            color: #e2e8f0;
+        }
+
+        .school-split {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 22px;
+            align-items: center;
+        }
+
+        /* Favorites / Top Picks Tab */
+        .fav-hero-card {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 26px;
+            background: var(--card-bg);
+            border: 1px solid rgba(0, 242, 254, 0.22);
+            border-radius: 20px;
+            padding: 26px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .fav-photo {
+            width: 100%;
+            height: 280px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 242, 254, 0.3);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .fav-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .fav-details h3 {
+            font-size: 1.45rem;
+            margin-bottom: 8px;
+        }
+
+        .fav-details p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+            margin-bottom: 14px;
+        }
+
+        /* 5-Photo Bike Gallery Grid */
+        .bike-gallery-box {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 20px;
+            padding: 22px;
+            margin-bottom: 24px;
+        }
+
+        .bike-gallery-box h3 {
+            font-size: 1.15rem;
+            margin-bottom: 14px;
+            color: #ffffff;
+        }
+
+        .bike-grid-5 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+
+        .bike-slot {
+            position: relative;
+            height: 195px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 242, 254, 0.24);
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .bike-slot img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.35s;
+        }
+
+        .bike-slot:hover img {
+            transform: scale(1.06);
+        }
+
+        .bike-slot-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.94));
+            padding: 14px 8px 6px;
+            font-size: 0.74rem;
+            color: #e2e8f0;
+            text-align: center;
+        }
+
+        .fav-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        /* Photos Tab Layout */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .gallery-card {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 310px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            transition: 0.4s;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(6, 9, 19, 0.95));
+            padding: 22px 14px 12px;
+            font-size: 0.84rem;
+            color: #ffffff;
+        }
+
+        /* Social Tab Layout */
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .social-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 26px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: 0.3s;
+        }
+
+        .social-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .social-card.fb:hover { border-color: #1877f2; }
+        .social-card.ig:hover { border-color: #e1306c; }
+        .social-card.yt:hover { border-color: #ff0000; }
+
+        .social-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .social-card p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            margin-bottom: 20px;
+        }
+
+        .social-btn {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #ffffff;
+        }
+
+        .btn-fb { background: linear-gradient(135deg, #1877f2, #38bdf8); }
+        .btn-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+        .btn-yt { background: linear-gradient(135deg, #ff0000, #c00000); }
+
+        /* Contact / Direct Message Box */
+        .contact-wrap {
+            max-width: 680px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 28px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            background: rgba(6, 9, 19, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            padding: 12px 14px;
+            color: #ffffff;
+            font-size: 0.92rem;
+            outline: none;
+            transition: 0.25s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent-cyan);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 960px) {
+            .bike-grid-5 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .stats-bar, .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .social-grid, .feature-grid, .fav-grid-3, .edu-photos-2, .home-extra-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-grid, .school-split, .fav-hero-card {
+                grid-template-columns: 1fr;
+            }
+            .about-photo {
+                height: 280px;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .gallery-card, .bike-slot {
+                height: 210px;
+            }
+            .bike-grid-5 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .nav-btn {
+                padding: 6px 12px;
+                font-size: 0.78rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Top Multi-Tab Navigation -->
+        <nav>
+            <button class="nav-btn active" onclick="openPage('home', this)">Home</button>
+            <button class="nav-btn" onclick="openPage('about', this)">About</button>
+            <button class="nav-btn" onclick="openPage('education', this)">Education</button>
+            <button class="nav-btn" onclick="openPage('favorites', this)">Favorites</button>
+            <button class="nav-btn" onclick="openPage('photos', this)">Photos</button>
+            <button class="nav-btn" onclick="openPage('social', this)">Social</button>
+            <button class="nav-btn" onclick="openPage('contact', this)">Contact</button>
+        </nav>
+
+        <!-- 1. HOME PAGE -->
+        <section id="home" class="page-section active">
+            <div class="hero-box">
+                <div class="avatar-ring">
+                    <img src="pic1.jpg" alt="Mustakim Mahmud Tusar">
+                </div>
+                <div class="badge">Personal Portfolio • Niamatpur & Rajshahi</div>
+                <h1>Mustakim Mahmud Tusar</h1>
+                <p>Class 11 Student at Rajshahi Cantonment Public School & College | Aesthetic Video Editor, Yamaha FZ V2 Lover & Web Learner.</p>
+                <div class="btn-group">
+                    <button class="btn-primary" onclick="openPageByName('education')">Academic Journey</button>
+                    <button class="btn-outline" onclick="openPageByName('favorites')">FZ V2 & Favorites</button>
+                    <button class="btn-outline" onclick="openPageByName('contact')">Direct Message</button>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <h3>Class 11</h3>
+                    <span>RCPSC • Humanities</span>
+                </div>
+                <div class="stat-item">
+                    <h3>GPA 4.33</h3>
+                    <span>SSC 2026 • Horipur 2nd High</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Niamatpur</h3>
+                    <span>Main Home • Naogaon</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Sheroil</h3>
+                    <span>Study Stay • Rajshahi</span>
+                </div>
+            </div>
+
+            <div class="home-extra-grid">
+                <div class="home-panel">
+                    <h3>Quick Snapshot</h3>
+                    <p>I am currently studying in Class 11 (Humanities, Shapla Section) at <strong>Rajshahi Cantonment Public School & College</strong>, with a dream to pursue <strong>Honours in English</strong>. Alongside studies, I create aesthetic lyrical edits, practice web design with HTML & CSS, and enjoy riding our <strong>Yamaha FZ V2</strong>.</p>
+                    <div class="tag-list">
+                        <span class="tag">English Honours Dream</span>
+                        <span class="tag">Video Editing</span>
+                        <span class="tag">HTML & CSS</span>
+                        <span class="tag">Yamaha FZ V2</span>
+                    </div>
+                </div>
+
+                <div class="home-panel">
+                    <h3>Where I'm Based</h3>
+                    <div class="loc-list">
+                        <div class="loc-chip">
+                            <small>Main Home</small>
+                            <strong>Niamatpur, Naogaon</strong>
+                        </div>
+                        <div class="loc-chip">
+                            <small>Staying for Studies</small>
+                            <strong>Sheroil Kacha Bazar, Rajshahi</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-banner">
+                <p>"Stay consistent, build quietly, and let your work speak when the moment arrives."</p>
+                <span>— Mustakim Mahmud Tusar</span>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT & LIFESTYLE PAGE -->
+        <section id="about" class="page-section">
+            <div class="page-header">
+                <h2>About <span>Me</span></h2>
+                <p>My background, living places, and creative interests</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-photo">
+                    <img src="pic2.jpg" alt="Mustakim Mahmud Tusar Portrait">
+                </div>
+                <div class="about-text">
+                    <h3>Hello! I'm Mustakim Mahmud Tusar 👋</h3>
+                    <p>My main home is in <strong>Niamatpur, Naogaon</strong>, and for my college studies I stay in <strong>Sheroil Kacha Bazar, Rajshahi</strong>. After passing SSC in 2026 from <strong>Horipur 2nd High School</strong>, I enrolled in Class 11 (Humanities) at <strong>Rajshahi Cantonment Public School & College</strong>.</p>
+                    <p>I aim to study <strong>Honours in English</strong> in the future. Beyond academics, I enjoy riding our Yamaha FZ V2, crafting aesthetic lyrical edits, taking mobile photos, doing home workouts, and learning HTML & CSS.</p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🎬 Creative Editing & Visuals</h3>
+                    <p>Producing emotional lyrical overlay edits, calm nature clips, and aesthetic visual stories using clean fonts.</p>
+                    <div class="tag-list">
+                        <span class="tag">CapCut Editing</span>
+                        <span class="tag">Aesthetic Visuals</span>
+                        <span class="tag">Clean Typography</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🏋️ Fitness, Tech & Lifestyle</h3>
+                    <p>Staying disciplined with home bodyweight workouts, exploring web development, and relaxing with music and anime.</p>
+                    <div class="tag-list">
+                        <span class="tag">Home Workouts</span>
+                        <span class="tag">HTML5 & CSS3</span>
+                        <span class="tag">Anime & Music</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EDUCATION PAGE (College + Previous School with Photo Slots) -->
+        <section id="education" class="page-section">
+            <div class="page-header">
+                <h2>Academic <span>Journey</span></h2>
+                <p>My current college and previous school life</p>
+            </div>
+
+            <!-- Current College Card -->
+            <div class="edu-card">
+                <span class="edu-badge">Current Institution • 2026 — Present</span>
+                <h3>Rajshahi Cantonment Public School & College (RCPSC)</h3>
+                <p>I am currently studying in Class 11 under the Humanities (Arts) group in the Bangla Version (Shapla Section). While attending college in Rajshahi, I stay around <strong>Sheroil Kacha Bazar, Rajshahi</strong>, and work toward my future goal of studying English Honours.</p>
+                
+                <div class="edu-meta">
+                    <div class="edu-meta-item">
+                        <small>Class & Group</small>
+                        <strong>Class 11 • Humanities (Arts)</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Version & Section</small>
+                        <strong>Bangla Version • Shapla</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Study Stay</small>
+                        <strong>Sheroil Kacha Bazar, Rajshahi</strong>
+                    </div>
+                    <div class="edu-meta-item">
+                        <small>Ambition</small>
+                        <strong>Honours in English</strong>
+                    </div>
+                </div>
+
+                <div class="edu-photos-2">
+                    <div class="edu-photo-box">
+                        <img src="college1.jpg" alt="RCPSC Campus View 1">
+                        <div class="edu-photo-label">RCPSC Campus — College Memories (college1.jpg)</div>
+                    </div>
+                    <div class="edu-photo-box">
+                        <img src="college2.jpg" alt="RCPSC Campus View 2">
+                        <div class="edu-photo-label">Rajshahi Cantonment Public School & College (college2.jpg)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Previous School Card -->
+            <div class="edu-card">
+                <div class="school-split">
+                    <div>
+                        <span class="edu-badge">Previous School • SSC 2026</span>
+                        <h3>Horipur 2nd High School</h3>
+                        <p>I completed my secondary schooling at <strong>Horipur 2nd High School</strong> and passed the 2026 SSC examinations under the Rajshahi Education Board with a <strong>GPA of 4.33 (937 total marks)</strong>. My main home is in <strong>Niamatpur, Naogaon</strong>, where my roots and school memories lie.</p>
+                        <div class="tag-list">
+                            <span class="tag">SSC Batch 2026</span>
+                            <span class="tag">GPA 4.33 (937 Marks)</span>
+                            <span class="tag">Niamatpur, Naogaon</span>
+                        </div>
+                    </div>
+                    <div class="edu-photo-box">
+                        <img src="school.jpg" alt="Horipur 2nd High School">
+                        <div class="edu-photo-label">Horipur 2nd High School (school.jpg)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FAVORITES / TOP PICKS PAGE -->
+        <section id="favorites" class="page-section">
+            <div class="page-header">
+                <h2>Favorites & <span>Top Picks</span></h2>
+                <p>My Yamaha FZ V2 showcase, top entertainment, and daily favorites</p>
+            </div>
+
+            <!-- Yamaha FZ V2 Showcase -->
+            <div class="fav-hero-card">
+                <div class="fav-photo">
+                    <img src="bike.jpg" alt="Yamaha FZ V2 Main">
+                </div>
+                <div class="fav-details">
+                    <span class="edu-badge">Favorite Machine 🏍️</span>
+                    <h3>Yamaha FZ V2 (FZ-S FI V2)</h3>
+                    <p>My favorite street machine! With its sharp streetfighter look, smooth fuel-injected engine, balanced handling, and comfortable riding feel, it makes every trip between Niamatpur and Rajshahi memorable.</p>
+                    <div class="tag-list">
+                        <span class="tag">149cc FI Engine</span>
+                        <span class="tag">Streetfighter Stance</span>
+                        <span class="tag">Smooth Highway Ride</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Bike Photo Slots -->
+            <div class="bike-gallery-box">
+                <h3>Yamaha FZ V2 — 5 Photo Slots</h3>
+                <div class="bike-grid-5">
+                    <div class="bike-slot">
+                        <img src="bike1.jpg" alt="FZ V2 Shot 1">
+                        <div class="bike-slot-label">FZ V2 Click 1 (bike1.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike2.jpg" alt="FZ V2 Shot 2">
+                        <div class="bike-slot-label">FZ V2 Click 2 (bike2.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike3.jpg" alt="FZ V2 Shot 3">
+                        <div class="bike-slot-label">FZ V2 Click 3 (bike3.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike4.jpg" alt="FZ V2 Shot 4">
+                        <div class="bike-slot-label">FZ V2 Click 4 (bike4.jpg)</div>
+                    </div>
+                    <div class="bike-slot">
+                        <img src="bike5.jpg" alt="FZ V2 Shot 5">
+                        <div class="bike-slot-label">FZ V2 Click 5 (bike5.jpg)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Top Picks -->
+            <div class="fav-grid-3">
+                <div class="feature-card">
+                    <h3>🎌 Favorite Anime</h3>
+                    <p>Action-packed and emotional stories that keep me hooked in my free time.</p>
+                    <div class="tag-list">
+                        <span class="tag">Bleach: TYBW</span>
+                        <span class="tag">Boruto</span>
+                        <span class="tag">Hell's Paradise</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🎵 Music & Edits</h3>
+                    <p>Soulful Hindi and Bengali tracks that inspire my lyrical video edits.</p>
+                    <div class="tag-list">
+                        <span class="tag">Arijit Singh</span>
+                        <span class="tag">Lyrical Overlays</span>
+                        <span class="tag">Lo-Fi & Emotional</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>☕ Everyday Vibes</h3>
+                    <p>Simple things that make my day better after classes and workouts.</p>
+                    <div class="tag-list">
+                        <span class="tag">Milk Tea (Dudh Cha)</span>
+                        <span class="tag">Evening Rides</span>
+                        <span class="tag">Clean Typography</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHOTOS GALLERY PAGE -->
+        <section id="photos" class="page-section">
+            <div class="page-header">
+                <h2>Featured <span>Moments</span></h2>
+                <p>Captured clicks and everyday memories</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <img src="pic1.jpg" alt="Tusar Outdoor Shot 1">
+                    <div class="gallery-caption">Everyday Diaries — Outdoor Vibe</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic2.jpg" alt="Tusar Outdoor Shot 2">
+                    <div class="gallery-caption">Calm & Nature — Peaceful Moments</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic3.jpg" alt="Tusar Moment 3">
+                    <div class="gallery-caption">Golden Hours — Everyday Memories</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="pic4.jpg" alt="Tusar Moment 4">
+                    <div class="gallery-caption">Creative Lens — Aesthetic Frame</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SOCIAL HUB PAGE -->
+        <section id="social" class="page-section">
+            <div class="page-header">
+                <h2>Connect on <span>Social</span></h2>
+                <p>Follow my content and reach out across platforms</p>
+            </div>
+
+            <div class="social-grid">
+                <div class="social-card fb">
+                    <div>
+                        <h3>Facebook</h3>
+                        <p>Follow my daily updates, posts, and connect with me directly on Facebook.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1AMTy4hCxi/" target="_blank" class="social-btn btn-fb">Visit Facebook</a>
+                </div>
+
+                <div class="social-card ig">
+                    <div>
+                        <h3>Instagram (@tusar_7740)</h3>
+                        <p>Check out my aesthetic clicks, reels, and personal moments on Instagram.</p>
+                    </div>
+                    <a href="https://www.instagram.com/tusar_7740?cnvx=MTUzYmQ3MzI4NzNtcw==" target="_blank" class="social-btn btn-ig">Visit Instagram</a>
+                </div>
+
+                <div class="social-card yt">
+                    <div>
+                        <h3>YouTube (Unsuccessful)</h3>
+                        <p>Watch my lyrical edits, visual clips, and creative videos on YouTube.</p>
+                    </div>
+                    <a href="https://youtube.com/@unsuccessful-4" target="_blank" class="social-btn btn-yt">Visit YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT / DIRECT MESSAGE PAGE -->
+        <section id="contact" class="page-section">
+            <div class="page-header">
+                <h2>Direct <span>Message</span></h2>
+                <p>Have a question, feedback, or want to say hello? Send me a message!</p>
+            </div>
+
+            <div class="contact-wrap">
+                <form onsubmit="sendDirectMessage(event)">
+                    <div class="form-group">
+                        <label for="senderName">Your Name</label>
+                        <input type="text" id="senderName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderSubject">Subject</label>
+                        <input type="text" id="senderSubject" placeholder="e.g. Portfolio Feedback / Hello" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderMessage">Message</label>
+                        <textarea id="senderMessage" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <p>Designed & Built by <strong>Mustakim Mahmud Tusar</strong> &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script>
+        function openPage(pageId, btnElement) {
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            if (btnElement) btnElement.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function openPageByName(pageId) {
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(btn => {
+                if (btn.getAttribute('onclick').includes("'" + pageId + "'")) {
+                    openPage(pageId, btn);
+                }
+            });
+        }
+
+        function sendDirectMessage(e) {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value;
+            const subject = document.getElementById('senderSubject').value;
+            const message = document.getElementById('senderMessage').value;
+            const body = encodeURIComponent("From: " + name + "\n\n" + message);
+            window.location.href = "mailto:ahmudmustakim54@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + body;
         }
     </script>
 </body>
